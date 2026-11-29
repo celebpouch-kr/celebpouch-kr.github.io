@@ -1,5 +1,175 @@
 [
   {
+    "num": 45,
+    "episode_id": "45_leeminjung_aesop_olous_spray",
+    "celeb": "이민정",
+    "brand": "이솝 (Aesop)",
+    "name": "올루스 아로마틱 룸 스프레이",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://www.coupang.com/np/search?q=%EC%9D%B4%EC%86%9D%20%EC%98%AC%EB%A3%A8%EC%8A%A4%20%EC%95%84%EB%A1%9C%EB%A7%88%ED%8B%B1%20%EB%A3%B8",
+    "has_affiliate": false,
+    "thumb": "assets/thumbs/ep_045.jpg",
+    "tags": [
+      "이민정 이솝",
+      "이솝 룸스프레이",
+      "집들이 선물"
+    ]
+  },
+  {
+    "num": 44,
+    "episode_id": "44_chaejungan_arocell_collagen_mask",
+    "celeb": "채정안",
+    "brand": "아로셀 (AROCELL)",
+    "name": "슈퍼 콜라겐 마스크",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://www.coupang.com/np/search?q=%EC%95%84%EB%A1%9C%EC%85%80%20%EC%8A%88%ED%8D%BC%20%EC%BD%9C%EB%9D%BC%EA%B2%90%20%EB%A7%88%EC%8A%A4%ED%81%AC",
+    "has_affiliate": false,
+    "thumb": "assets/thumbs/ep_044.jpg",
+    "tags": [
+      "채정안 마스크팩",
+      "아로셀 콜라겐",
+      "수면팩 쫀광"
+    ]
+  },
+  {
+    "num": 43,
+    "episode_id": "43_wonyoung_treecell_night_shampoo",
+    "celeb": "장원영 샤워법",
+    "brand": "트리셀 (Treecell)",
+    "name": "나이트 콜라겐 샴푸",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://www.coupang.com/np/search?q=%ED%8A%B8%EB%A6%AC%EC%85%80%20%EB%82%98%EC%9D%B4%ED%8A%B8%20%EC%BD%9C%EB%9D%BC%EA%B2%90%20%EC%83%B4%ED%91%B8",
+    "has_affiliate": false,
+    "thumb": "assets/thumbs/ep_043.jpg",
+    "tags": [
+      "트리셀 샴푸",
+      "나이트 콜라겐",
+      "지성 두피 샴푸"
+    ]
+  },
+  {
+    "num": 42,
+    "episode_id": "42_sana_refa_scalp_brush",
+    "celeb": "트와이스 사나",
+    "brand": "리파 (ReFa)",
+    "name": "하트 브러시 포 스칼프",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://www.coupang.com/np/search?q=%EB%A6%AC%ED%8C%8C%20%ED%95%98%ED%8A%B8%20%EB%B8%8C%EB%9F%AC%EC%8B%9C%20%ED%8F%AC",
+    "has_affiliate": false,
+    "thumb": "assets/thumbs/ep_042.jpg",
+    "tags": [
+      "트와이스 사나",
+      "리파 두피브러시",
+      "하트 브러시"
+    ]
+  },
+  {
+    "num": 41,
+    "episode_id": "41_hangain_ryo_volume_shampoo",
+    "celeb": "한가인",
+    "brand": "려 (RYO)",
+    "name": "루트젠 여성 맞춤 탈모증상전문케어 볼륨 샴푸",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://www.coupang.com/np/search?q=%EB%A0%A4%20%EB%A3%A8%ED%8A%B8%EC%A0%A0%20%EC%97%AC%EC%84%B1%20%EB%A7%9E%EC%B6%A4",
+    "has_affiliate": false,
+    "thumb": "assets/thumbs/ep_041.jpg",
+    "tags": [
+      "한가인 샴푸",
+      "려 루트젠",
+      "여성 탈모 볼륨"
+    ]
+  },
+  {
+    "num": 40,
+    "episode_id": "40_jihyo_tamburins_handcream",
+    "celeb": "트와이스 지효",
+    "brand": "탬버린즈 (TAMBURINS)",
+    "name": "퍼퓸 핸드크림 보타리",
+    "price": "",
+    "category": "바디/향수",
+    "url": "https://www.coupang.com/np/search?q=%ED%83%AC%EB%B2%84%EB%A6%B0%EC%A6%88%20%ED%8D%BC%ED%93%B8%20%ED%95%B8%EB%93%9C%ED%81%AC%EB%A6%BC%20%EB%B3%B4%ED%83%80%EB%A6%AC",
+    "has_affiliate": false,
+    "thumb": "assets/thumbs/ep_040.jpg",
+    "tags": [
+      "트와이스 지효",
+      "탬버린즈 핸드크림",
+      "중성 우디향"
+    ]
+  },
+  {
+    "num": 39,
+    "episode_id": "39_chaejungan_parnell_cicamanu_serum",
+    "celeb": "채정안",
+    "brand": "파넬 (Parnell)",
+    "name": "시카마누 92 세럼",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/i4qFzHgin6",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_039.jpg",
+    "tags": [
+      "채정안 세럼",
+      "파넬 시카마누",
+      "올영 1위 진정"
+    ]
+  },
+  {
+    "num": 38,
+    "episode_id": "38_sullyoon_bioderma_hydrabio_essence",
+    "celeb": "엔믹스 설윤",
+    "brand": "바이오더마 (BIODERMA)",
+    "name": "하이드라비오 에센스 로션",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/i4qEq9woUe",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_038.jpg",
+    "tags": [
+      "설윤 에센스",
+      "바이오더마",
+      "화장 잘 먹는 기초"
+    ]
+  },
+  {
+    "num": 37,
+    "episode_id": "37_chaejungan_skin1004_calming_pad",
+    "celeb": "채정안",
+    "brand": "스킨1004 (SKIN1004)",
+    "name": "마다가스카르 센텔라 퀵 카밍 패드",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/i4qDnEP19U",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_037.jpg",
+    "tags": [
+      "채정안 패드",
+      "스킨1004",
+      "냉장고 진정팩"
+    ]
+  },
+  {
+    "num": 36,
+    "episode_id": "36_rose_ysl_candy_glaze_lipbalm",
+    "celeb": "블랙핑크 로제",
+    "brand": "입생로랑 (YSL Beauty)",
+    "name": "러브샤인 캔디 글레이즈 컬러 밤",
+    "price": "",
+    "category": "립밤/립",
+    "url": "https://link.coupang.com/a/i4qCe6weJg",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_036.jpg",
+    "tags": [
+      "로제 립밤",
+      "입생로랑 립밤",
+      "챙쫀핑"
+    ]
+  },
+  {
     "num": 35,
     "episode_id": "35_leeminjung_soonsoo_phytoncide",
     "celeb": "이민정",
