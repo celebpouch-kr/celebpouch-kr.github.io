@@ -9,10 +9,10 @@
 - 사이트맵: https://celebpouch-kr.github.io/sitemap.xml
 
 ## 등록 제품 목록 (최신순)
-- [35번] 순수백과 피톤치드 편백수 탈취 스프레이 500ml (스킨케어): https://celebpouch-kr.github.io/p/35/ | 쿠팡: https://www.coupang.com/np/search?q=%EC%88%9C%EC%88%98%EB%B0%B1%EA%B3%BC%20%ED%94%BC%ED%86%A4%EC%B9%98%EB%93%9C%20%ED%8E%B8%EB%B0%B1%EC%88%98%20%ED%83%88%EC%B7%A8
-- [34번] 메디큐브 (medicube) PDRN 핑크 젤리 미스트 (스킨케어): https://celebpouch-kr.github.io/p/34/ | 쿠팡: https://www.coupang.com/np/search?q=%EB%A9%94%EB%94%94%ED%81%90%EB%B8%8C%20PDRN%20%ED%95%91%ED%81%AC%20%EC%A0%A4%EB%A6%AC
-- [33번] 코스알엑스 (COSRX) 더 세라마이드 스킨 베리어 모이스처라이저 (스킨케어): https://celebpouch-kr.github.io/p/33/ | 쿠팡: https://www.coupang.com/np/search?q=%EC%BD%94%EC%8A%A4%EC%95%8C%EC%97%91%EC%8A%A4%20%EB%8D%94%20%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C%20%EC%8A%A4%ED%82%A8
-- [32번] 만타 (MANTA) 만타 헬시 헤어 브러시 (장원영 빗) (스킨케어): https://celebpouch-kr.github.io/p/32/ | 쿠팡: https://www.coupang.com/np/search?q=%EB%A7%8C%ED%83%80%20%ED%97%AC%EC%8B%9C%20%ED%97%A4%EC%96%B4%20%EB%B8%8C%EB%9F%AC%EC%8B%9C
+- [35번] 순수백과 피톤치드 편백수 탈취 스프레이 500ml (스킨케어): https://celebpouch-kr.github.io/p/35/ | 쿠팡: https://link.coupang.com/a/i4jd6eHnxc
+- [34번] 메디큐브 (medicube) PDRN 핑크 젤리 미스트 (스킨케어): https://celebpouch-kr.github.io/p/34/ | 쿠팡: https://link.coupang.com/a/i4jc3NT1TE
+- [33번] 코스알엑스 (COSRX) 더 세라마이드 스킨 베리어 모이스처라이저 (스킨케어): https://celebpouch-kr.github.io/p/33/ | 쿠팡: https://link.coupang.com/a/i4jbH7c4hU
+- [32번] 만타 (MANTA) 만타 헬시 헤어 브러시 (장원영 빗) (스킨케어): https://celebpouch-kr.github.io/p/32/ | 쿠팡: https://link.coupang.com/a/i4jakwrJsa
 - [31번] 수면 케어 저자극 에어홀 입벌림 방지 테이프 (32매) (스킨케어): https://celebpouch-kr.github.io/p/31/ | 쿠팡: https://www.coupang.com/np/search?q=%EC%88%98%EB%A9%B4%20%EC%BC%80%EC%96%B4%20%EC%A0%80%EC%9E%90%EA%B7%B9%20%EC%97%90%EC%96%B4%ED%99%80
 - [30번] 페리페라 (peripera) 스피디 스키니 브로우 (스킨케어): https://celebpouch-kr.github.io/p/30/ | 쿠팡: https://link.coupang.com/a/i4gSdQo37k
 - [29번] 려 (RYO) 루트젠 탈모증상전문케어 두피 에센스 (스킨케어): https://celebpouch-kr.github.io/p/29/ | 쿠팡: https://www.coupang.com/np/search?q=%EB%A0%A4%20%EB%A3%A8%ED%8A%B8%EC%A0%A0%20%ED%83%88%EB%AA%A8%EC%A6%9D%EC%83%81%EC%A0%84%EB%AC%B8%EC%BC%80%EC%96%B4%20%EB%91%90%ED%94%BC
