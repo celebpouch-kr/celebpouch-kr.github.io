@@ -1,5 +1,175 @@
 [
   {
+    "num": 35,
+    "episode_id": "35_leeminjung_soonsoo_phytoncide",
+    "celeb": "이민정",
+    "brand": "순수백과",
+    "name": "피톤치드 편백수 탈취 스프레이 500ml",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://www.coupang.com/np/search?q=%EC%88%9C%EC%88%98%EB%B0%B1%EA%B3%BC%20%ED%94%BC%ED%86%A4%EC%B9%98%EB%93%9C%20%ED%8E%B8%EB%B0%B1%EC%88%98%20%ED%83%88%EC%B7%A8",
+    "has_affiliate": false,
+    "thumb": "assets/thumbs/ep_035.jpg",
+    "tags": [
+      "이민정 편백수",
+      "순수백과 피톤치드",
+      "침구 탈취"
+    ]
+  },
+  {
+    "num": 34,
+    "episode_id": "34_hangain_medicube_pdrn_mist",
+    "celeb": "한가인",
+    "brand": "메디큐브 (medicube)",
+    "name": "PDRN 핑크 젤리 미스트",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://www.coupang.com/np/search?q=%EB%A9%94%EB%94%94%ED%81%90%EB%B8%8C%20PDRN%20%ED%95%91%ED%81%AC%20%EC%A0%A4%EB%A6%AC",
+    "has_affiliate": false,
+    "thumb": "assets/thumbs/ep_034.jpg",
+    "tags": [
+      "한가인 미스트",
+      "청담샵 물광",
+      "PDRN 젤리미스트"
+    ]
+  },
+  {
+    "num": 33,
+    "episode_id": "33_directorpi_cosrx_ceramide",
+    "celeb": "디렉터파이",
+    "brand": "코스알엑스 (COSRX)",
+    "name": "더 세라마이드 스킨 베리어 모이스처라이저",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://www.coupang.com/np/search?q=%EC%BD%94%EC%8A%A4%EC%95%8C%EC%97%91%EC%8A%A4%20%EB%8D%94%20%EC%84%B8%EB%9D%BC%EB%A7%88%EC%9D%B4%EB%93%9C%20%EC%8A%A4%ED%82%A8",
+    "has_affiliate": false,
+    "thumb": "assets/thumbs/ep_033.jpg",
+    "tags": [
+      "디렉터파이 1위",
+      "세라마이드 장벽크림",
+      "겨울 보습"
+    ]
+  },
+  {
+    "num": 32,
+    "episode_id": "32_wonyoung_manta_brush",
+    "celeb": "장원영 샤워법",
+    "brand": "만타 (MANTA)",
+    "name": "만타 헬시 헤어 브러시 (장원영 빗)",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://www.coupang.com/np/search?q=%EB%A7%8C%ED%83%80%20%ED%97%AC%EC%8B%9C%20%ED%97%A4%EC%96%B4%20%EB%B8%8C%EB%9F%AC%EC%8B%9C",
+    "has_affiliate": false,
+    "thumb": "assets/thumbs/ep_032.jpg",
+    "tags": [
+      "장원영 빗",
+      "만타 브러시",
+      "두피 마사지"
+    ]
+  },
+  {
+    "num": 31,
+    "episode_id": "31_illit_moka_mouth_tape",
+    "celeb": "아일릿 모카",
+    "brand": "수면 케어",
+    "name": "저자극 에어홀 입벌림 방지 테이프 (32매)",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://www.coupang.com/np/search?q=%EC%88%98%EB%A9%B4%20%EC%BC%80%EC%96%B4%20%EC%A0%80%EC%9E%90%EA%B7%B9%20%EC%97%90%EC%96%B4%ED%99%80",
+    "has_affiliate": false,
+    "thumb": "assets/thumbs/ep_031.jpg",
+    "tags": [
+      "아일릿 모카",
+      "입벌림 방지 테이프",
+      "숙소 N차 재구매"
+    ]
+  },
+  {
+    "num": 30,
+    "episode_id": "30_rescene_minami_peripera_brow",
+    "celeb": "리센느 미나미",
+    "brand": "페리페라 (peripera)",
+    "name": "스피디 스키니 브로우",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/i4gSdQo37k",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_030.jpg",
+    "tags": [
+      "리센느 미나미",
+      "페리페라 브로우",
+      "아이돌 파우치"
+    ]
+  },
+  {
+    "num": 29,
+    "episode_id": "29_hangain_ryo_scalp_essence",
+    "celeb": "한가인",
+    "brand": "려 (RYO)",
+    "name": "루트젠 탈모증상전문케어 두피 에센스",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://www.coupang.com/np/search?q=%EB%A0%A4%20%EB%A3%A8%ED%8A%B8%EC%A0%A0%20%ED%83%88%EB%AA%A8%EC%A6%9D%EC%83%81%EC%A0%84%EB%AC%B8%EC%BC%80%EC%96%B4%20%EB%91%90%ED%94%BC",
+    "has_affiliate": false,
+    "thumb": "assets/thumbs/ep_029.jpg",
+    "tags": [
+      "한가인 두피에센스",
+      "정수리 탈모",
+      "뿌리 볼륨"
+    ]
+  },
+  {
+    "num": 28,
+    "episode_id": "28_rescene_woni_vt_sunscreen",
+    "celeb": "리센느 원이",
+    "brand": "브이티 (VT COSMETICS)",
+    "name": "PDRN 에어 클라우드 선스크린",
+    "price": "",
+    "category": "톤업/베이스",
+    "url": "https://link.coupang.com/a/i4gOoSkCyq",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_028.jpg",
+    "tags": [
+      "리센느 원이",
+      "무중력 선크림",
+      "끈적임 없는 선크림"
+    ]
+  },
+  {
+    "num": 27,
+    "episode_id": "27_leeminjung_restinnature_spray",
+    "celeb": "이민정",
+    "brand": "레스트인네이처 (Rest in Nature)",
+    "name": "프레쉬그라스 섬유 룸스프레이",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/i4gM1I5Cr6",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_027.jpg",
+    "tags": [
+      "이민정 룸스프레이",
+      "집들이 선물",
+      "우디 시트러스"
+    ]
+  },
+  {
+    "num": 26,
+    "episode_id": "26_hangain_medicube_pdrn_cream",
+    "celeb": "한가인",
+    "brand": "메디큐브 (medicube)",
+    "name": "PDRN 핑크 콜라겐 캡슐 크림",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/i4gLGJgQmW",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_026.jpg",
+    "tags": [
+      "한가인 크림",
+      "연어 PDRN",
+      "탄력 물광"
+    ]
+  },
+  {
     "num": 25,
     "episode_id": "25_drpark_torriden_serum",
     "celeb": "피부과 전문의",
