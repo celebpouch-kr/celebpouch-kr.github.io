@@ -1,532 +1,5 @@
 [
   {
-    "num": 45,
-    "episode_id": "45_leeminjung_aesop_olous_spray",
-    "celeb": "이민정",
-    "brand": "이솝 (Aesop)",
-    "name": "올루스 아로마틱 룸 스프레이",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i4zcrgoqGW",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_045.jpg",
-    "tags": [
-      "이민정 이솝",
-      "이솝 룸스프레이",
-      "집들이 선물"
-    ]
-  },
-  {
-    "num": 44,
-    "episode_id": "44_chaejungan_arocell_collagen_mask",
-    "celeb": "채정안",
-    "brand": "아로셀 (AROCELL)",
-    "name": "슈퍼 콜라겐 마스크",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i4zbwxBz52",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_044.jpg",
-    "tags": [
-      "채정안 마스크팩",
-      "아로셀 콜라겐",
-      "수면팩 쫀광"
-    ]
-  },
-  {
-    "num": 43,
-    "episode_id": "43_wonyoung_treecell_night_shampoo",
-    "celeb": "장원영 샤워법",
-    "brand": "트리셀 (Treecell)",
-    "name": "나이트 콜라겐 샴푸",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i4y9PQltv2",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_043.jpg",
-    "tags": [
-      "트리셀 샴푸",
-      "나이트 콜라겐",
-      "지성 두피 샴푸"
-    ]
-  },
-  {
-    "num": 42,
-    "episode_id": "42_sana_refa_scalp_brush",
-    "celeb": "트와이스 사나",
-    "brand": "리파 (ReFa)",
-    "name": "하트 브러시 포 스칼프",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i5BnptHb1E",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_042.jpg",
-    "tags": [
-      "트와이스 사나",
-      "리파 두피브러시",
-      "하트 브러시"
-    ]
-  },
-  {
-    "num": 41,
-    "episode_id": "41_hangain_ryo_volume_shampoo",
-    "celeb": "한가인",
-    "brand": "려 (RYO)",
-    "name": "루트젠 여성 맞춤 탈모증상전문케어 볼륨 샴푸",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i5Bt57HVoy",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_041.jpg",
-    "tags": [
-      "한가인 샴푸",
-      "려 루트젠",
-      "여성 탈모 볼륨"
-    ]
-  },
-  {
-    "num": 40,
-    "episode_id": "40_jihyo_tamburins_handcream",
-    "celeb": "트와이스 지효",
-    "brand": "탬버린즈 (TAMBURINS)",
-    "name": "퍼퓸 핸드크림 라레",
-    "price": "",
-    "category": "바디/향수",
-    "url": "https://link.coupang.com/a/i5By3dFomi",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_040.jpg",
-    "tags": [
-      "트와이스 지효",
-      "탬버린즈 핸드크림",
-      "중성 우디향"
-    ]
-  },
-  {
-    "num": 39,
-    "episode_id": "39_chaejungan_parnell_cicamanu_serum",
-    "celeb": "채정안",
-    "brand": "파넬 (Parnell)",
-    "name": "시카마누 92 세럼",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i4qFzHgin6",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_039.jpg",
-    "tags": [
-      "채정안 세럼",
-      "파넬 시카마누",
-      "올영 1위 진정"
-    ]
-  },
-  {
-    "num": 38,
-    "episode_id": "38_sullyoon_bioderma_hydrabio_essence",
-    "celeb": "엔믹스 설윤",
-    "brand": "바이오더마 (BIODERMA)",
-    "name": "하이드라비오 에센스 로션",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i4qEq9woUe",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_038.jpg",
-    "tags": [
-      "설윤 에센스",
-      "바이오더마",
-      "화장 잘 먹는 기초"
-    ]
-  },
-  {
-    "num": 37,
-    "episode_id": "37_chaejungan_skin1004_calming_pad",
-    "celeb": "채정안",
-    "brand": "스킨1004 (SKIN1004)",
-    "name": "마다가스카르 센텔라 퀵 카밍 패드",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i4qDnEP19U",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_037.jpg",
-    "tags": [
-      "채정안 패드",
-      "스킨1004",
-      "냉장고 진정팩"
-    ]
-  },
-  {
-    "num": 36,
-    "episode_id": "36_rose_ysl_candy_glaze_lipbalm",
-    "celeb": "블랙핑크 로제",
-    "brand": "입생로랑 (YSL Beauty)",
-    "name": "러브샤인 캔디 글레이즈 컬러 밤",
-    "price": "",
-    "category": "립밤/립",
-    "url": "https://link.coupang.com/a/i4qCe6weJg",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_036.jpg",
-    "tags": [
-      "로제 립밤",
-      "입생로랑 립밤",
-      "챙쫀핑"
-    ]
-  },
-  {
-    "num": 35,
-    "episode_id": "35_leeminjung_soonsoo_phytoncide",
-    "celeb": "이민정",
-    "brand": "순수백과",
-    "name": "피톤치드 편백수 탈취 스프레이 500ml",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i4jd6eHnxc",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_035.jpg",
-    "tags": [
-      "이민정 편백수",
-      "순수백과 피톤치드",
-      "침구 탈취"
-    ]
-  },
-  {
-    "num": 34,
-    "episode_id": "34_hangain_medicube_pdrn_mist",
-    "celeb": "한가인",
-    "brand": "메디큐브 (medicube)",
-    "name": "PDRN 핑크 젤리 미스트",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i4jc3NT1TE",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_034.jpg",
-    "tags": [
-      "한가인 미스트",
-      "청담샵 물광",
-      "PDRN 젤리미스트"
-    ]
-  },
-  {
-    "num": 33,
-    "episode_id": "33_directorpi_cosrx_ceramide",
-    "celeb": "디렉터파이",
-    "brand": "코스알엑스 (COSRX)",
-    "name": "더 세라마이드 스킨 베리어 모이스처라이저",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i4jbH7c4hU",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_033.jpg",
-    "tags": [
-      "디렉터파이 1위",
-      "세라마이드 장벽크림",
-      "겨울 보습"
-    ]
-  },
-  {
-    "num": 32,
-    "episode_id": "32_wonyoung_manta_brush",
-    "celeb": "장원영 샤워법",
-    "brand": "만타 (MANTA)",
-    "name": "만타 헬시 헤어 브러시 (장원영 빗)",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i4jakwrJsa",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_032.jpg",
-    "tags": [
-      "장원영 빗",
-      "만타 브러시",
-      "두피 마사지"
-    ]
-  },
-  {
-    "num": 31,
-    "episode_id": "31_illit_moka_mouth_tape",
-    "celeb": "아일릿 모카",
-    "brand": "수면 케어",
-    "name": "저자극 에어홀 입벌림 방지 테이프 (32매)",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i4kzBmZayO",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_031.jpg",
-    "tags": [
-      "아일릿 모카",
-      "입벌림 방지 테이프",
-      "숙소 N차 재구매"
-    ]
-  },
-  {
-    "num": 30,
-    "episode_id": "30_rescene_minami_peripera_brow",
-    "celeb": "리센느 미나미",
-    "brand": "페리페라 (peripera)",
-    "name": "스피디 스키니 브로우",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i4gSdQo37k",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_030.jpg",
-    "tags": [
-      "리센느 미나미",
-      "페리페라 브로우",
-      "아이돌 파우치"
-    ]
-  },
-  {
-    "num": 29,
-    "episode_id": "29_hangain_ryo_scalp_essence",
-    "celeb": "한가인",
-    "brand": "려 (RYO)",
-    "name": "루트젠 탈모증상전문케어 두피 에센스",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i4klZUOkua",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_029.jpg",
-    "tags": [
-      "한가인 두피에센스",
-      "정수리 탈모",
-      "뿌리 볼륨"
-    ]
-  },
-  {
-    "num": 28,
-    "episode_id": "28_rescene_woni_vt_sunscreen",
-    "celeb": "리센느 원이",
-    "brand": "브이티 (VT COSMETICS)",
-    "name": "PDRN 에어 클라우드 선스크린",
-    "price": "",
-    "category": "톤업/베이스",
-    "url": "https://link.coupang.com/a/i4gOoSkCyq",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_028.jpg",
-    "tags": [
-      "리센느 원이",
-      "무중력 선크림",
-      "끈적임 없는 선크림"
-    ]
-  },
-  {
-    "num": 27,
-    "episode_id": "27_leeminjung_restinnature_spray",
-    "celeb": "이민정",
-    "brand": "레스트인네이처 (Rest in Nature)",
-    "name": "프레쉬그라스 섬유 룸스프레이",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i4gM1I5Cr6",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_027.jpg",
-    "tags": [
-      "이민정 룸스프레이",
-      "집들이 선물",
-      "우디 시트러스"
-    ]
-  },
-  {
-    "num": 26,
-    "episode_id": "26_hangain_medicube_pdrn_cream",
-    "celeb": "한가인",
-    "brand": "메디큐브 (medicube)",
-    "name": "PDRN 핑크 콜라겐 캡슐 크림",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i4gLGJgQmW",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_026.jpg",
-    "tags": [
-      "한가인 크림",
-      "연어 PDRN",
-      "탄력 물광"
-    ]
-  },
-  {
-    "num": 25,
-    "episode_id": "25_drpark_torriden_serum",
-    "celeb": "피부과 전문의",
-    "brand": "토리든 (Torriden)",
-    "name": "다이브인 저분자 히알루론산 세럼",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i1rsXPg2O4",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_025.jpg",
-    "tags": [
-      "올영 1위 수분세럼",
-      "저분자 히알루론산",
-      "속건조 해결"
-    ]
-  },
-  {
-    "num": 24,
-    "episode_id": "24_drchoi_peptide_ampoule",
-    "celeb": "피부과 의사",
-    "brand": "성분에디터 (SUNGBOON EDITOR)",
-    "name": "실크 펩타이드 EGF 리프팅 앰플",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i1rroenS3M",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_024.jpg",
-    "tags": [
-      "바르는 보톡스 앰플",
-      "주름 탄력 케어",
-      "4050 안티에이징"
-    ]
-  },
-  {
-    "num": 23,
-    "episode_id": "23_dentist_radens_tongue",
-    "celeb": "치과의사",
-    "brand": "라덴스 (RADENS)",
-    "name": "안심 혀클리너",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i1rpGksNq0",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_023.jpg",
-    "tags": [
-      "입냄새 제거",
-      "백태 혀클리너",
-      "열탕소독 가능"
-    ]
-  },
-  {
-    "num": 22,
-    "episode_id": "22_dentist_curaprox_toothbrush",
-    "celeb": "치과의사",
-    "brand": "큐라프록스 (CURAPROX)",
-    "name": "CS 5460 초극세모 칫솔",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i1rn3v68c0",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_022.jpg",
-    "tags": [
-      "스위스 칫솔",
-      "잇몸 보호 칫솔",
-      "치과의사 직접 쓰는"
-    ]
-  },
-  {
-    "num": 21,
-    "episode_id": "21_dentist_drtung_floss",
-    "celeb": "치과의사",
-    "brand": "닥터텅스 (Dr.Tung's)",
-    "name": "스마트 치실",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i1qU3MMo1I",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_021.jpg",
-    "tags": [
-      "올리브영 1위 치실",
-      "치태 제거",
-      "치과의사 직접 쓰는"
-    ]
-  },
-  {
-    "num": 20,
-    "episode_id": "20_dentist_vussen28_toothpaste",
-    "celeb": "치과의사",
-    "brand": "뷰센 (VUSSEN)",
-    "name": "28 치아 미백 치약",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i1rmyfbjeC",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_020.jpg",
-    "tags": [
-      "올리브영 미백치약",
-      "과산화수소 2.8%",
-      "치과의사 추천"
-    ]
-  },
-  {
-    "num": 19,
-    "episode_id": "19_drlee_drg_sun",
-    "celeb": "동안 의사",
-    "brand": "닥터지 (Dr.G)",
-    "name": "그린 마일드 업 선 플러스",
-    "price": "",
-    "category": "톤업/베이스",
-    "url": "https://link.coupang.com/a/i1qS2ShW7U",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_019.jpg",
-    "tags": [
-      "올영 1위 선크림",
-      "순한 무기자차",
-      "SPF50+ PA++++"
-    ]
-  },
-  {
-    "num": 18,
-    "episode_id": "18_drchoi_numbuzin_sun",
-    "celeb": "피부과 의사",
-    "brand": "넘버즈인 (numbuzin)",
-    "name": "1번 청초 진정 맑은 물막 선크림",
-    "price": "",
-    "category": "톤업/베이스",
-    "url": "https://link.coupang.com/a/i1qRfoK0Y0",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_018.jpg",
-    "tags": [
-      "백탁없는 선크림",
-      "수분 유기자차",
-      "올리브영 선크림"
-    ]
-  },
-  {
-    "num": 17,
-    "episode_id": "17_drkim_aestura_sun",
-    "celeb": "피부과 의사",
-    "brand": "에스트라 (AESTURA)",
-    "name": "더마UV365 장벽수분 무기자차 선크림",
-    "price": "",
-    "category": "톤업/베이스",
-    "url": "https://link.coupang.com/a/i1qPsvrDpI",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_017.jpg",
-    "tags": [
-      "무기자차 선크림",
-      "민감성 피부 추천",
-      "올리브영 선크림"
-    ]
-  },
-  {
-    "num": 16,
-    "episode_id": "16_drchoi_aestura_cream",
-    "celeb": "피부과 의사",
-    "brand": "에스트라 (AESTURA)",
-    "name": "아토베리어 365 크림",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i1qNzQSm9Q",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_016.jpg",
-    "tags": [
-      "올리브영 장벽크림",
-      "세라마이드 판테놀",
-      "피부과 의사 추천"
-    ]
-  },
-  {
-    "num": 15,
-    "episode_id": "15_yujung_drg_soothing_cream",
-    "celeb": "",
-    "brand": "닥터지 (Dr.G)",
-    "name": "레드 블레미쉬 클리어 수딩 크림",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i0STDwM5YW",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_015.jpg",
-    "tags": [
-      "올영 1위 수분크림",
-      "쿨링 진정",
-      "공병 N통째"
-    ]
-  },
-  {
     "num": 14,
     "episode_id": "14_ryuhyeyoung_cetaphil_cream",
     "celeb": "류혜영",
@@ -541,24 +14,9 @@
       "류혜영 올영 찐템",
       "대용량 보습크림",
       "오일 믹스 꿀팁"
-    ]
-  },
-  {
-    "num": 13,
-    "episode_id": "13_drkim_larocheposay_sun",
-    "celeb": "피부과 전문의",
-    "brand": "라로슈포제 (La Roche-Posay)",
-    "name": "유비데아 안뗄리오스 멜트인 크림",
-    "price": "",
-    "category": "톤업/베이스",
-    "url": "https://link.coupang.com/a/i0SPVyiyaa",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_013.jpg",
-    "tags": [
-      "피부과 선크림",
-      "UVA 장파장 차단",
-      "안티에이징"
-    ]
+    ],
+    "released_at": "2026-12-01 12:01:11.818658+09:00",
+    "video_id": "TUeG6RfkU4A"
   },
   {
     "num": 12,
@@ -575,7 +33,28 @@
       "피부과 추천 재생크림",
       "판테놀 10%",
       "피부장벽 케어"
-    ]
+    ],
+    "released_at": "2026-11-30 19:31:07.026937+09:00",
+    "video_id": "HEVQrMnEz_w"
+  },
+  {
+    "num": 28,
+    "episode_id": "28_rescene_woni_vt_sunscreen",
+    "celeb": "리센느 원이",
+    "brand": "브이티 (VT COSMETICS)",
+    "name": "PDRN 에어 클라우드 선스크린",
+    "price": "",
+    "category": "톤업/베이스",
+    "url": "https://link.coupang.com/a/i4gOoSkCyq",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_028.jpg",
+    "tags": [
+      "리센느 원이",
+      "무중력 선크림",
+      "끈적임 없는 선크림"
+    ],
+    "released_at": "2026-11-30 12:01:53.997843+09:00",
+    "video_id": "b5X73kDVnO8"
   },
   {
     "num": 11,
@@ -592,7 +71,9 @@
       "한가인 치약",
       "시린이 미백",
       "욕실 찐템"
-    ]
+    ],
+    "released_at": "2026-11-29 19:31:26.667127+09:00",
+    "video_id": "MeEQNBEIMVY"
   },
   {
     "num": 10,
@@ -609,7 +90,9 @@
       "이나연 크림",
       "라운드랩 독도크림",
       "화잘먹 수분크림"
-    ]
+    ],
+    "released_at": "2026-11-29 12:00:48.803432+09:00",
+    "video_id": "gBDi-bb12e0"
   },
   {
     "num": 5,
@@ -626,7 +109,9 @@
       "김나영 립",
       "에스쁘아 보바피그",
       "가벼운 매트립"
-    ]
+    ],
+    "released_at": "2026-11-28 19:30:59.387739+09:00",
+    "video_id": "z59gCIddlFQ"
   },
   {
     "num": 4,
@@ -643,7 +128,9 @@
       "강민경 톤업크림",
       "선크림 겸용",
       "직장인 출근템"
-    ]
+    ],
+    "released_at": "2026-11-28 12:00:49.558124+09:00",
+    "video_id": "LkkXYjbC7Fo"
   },
   {
     "num": 3,
@@ -660,7 +147,9 @@
       "생얼 하이라이터",
       "코 성형급 광채",
       "투쿨포스쿨"
-    ]
+    ],
+    "released_at": "2026-11-27 19:30:55.582431+09:00",
+    "video_id": "6K6lRjPTc0k"
   },
   {
     "num": 2,
@@ -677,7 +166,9 @@
       "송혜교 립밤",
       "내추럴 혈색",
       "생얼 필수템"
-    ]
+    ],
+    "released_at": "2026-11-27 15:00:45.818993+09:00",
+    "video_id": "oJKQiZoXOek"
   },
   {
     "num": 1,
@@ -694,6 +185,8 @@
       "바닐라 캐시미어",
       "미국 타겟 직구템",
       "품절 대란"
-    ]
+    ],
+    "released_at": "2026-11-26 20:05:29+09:00",
+    "video_id": "ncw_Ovyv9h8"
   }
 ]
