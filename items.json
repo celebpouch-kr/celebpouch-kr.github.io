@@ -1,5 +1,24 @@
 [
   {
+    "num": 13,
+    "episode_id": "13_drkim_larocheposay_sun",
+    "celeb": "피부과 전문의",
+    "brand": "라로슈포제 (La Roche-Posay)",
+    "name": "유비데아 안뗄리오스 멜트인 크림",
+    "price": "",
+    "category": "톤업/베이스",
+    "url": "https://link.coupang.com/a/i0SPVyiyaa",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_013.jpg",
+    "tags": [
+      "피부과 선크림",
+      "UVA 장파장 차단",
+      "안티에이징"
+    ],
+    "released_at": "2026-12-01 19:30:51.843019+09:00",
+    "video_id": "d-mF1WB64co"
+  },
+  {
     "num": 14,
     "episode_id": "14_ryuhyeyoung_cetaphil_cream",
     "celeb": "류혜영",
