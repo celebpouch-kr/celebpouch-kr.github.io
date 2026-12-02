@@ -1,5 +1,24 @@
 [
   {
+    "num": 16,
+    "episode_id": "16_drchoi_aestura_cream",
+    "celeb": "피부과 의사",
+    "brand": "에스트라 (AESTURA)",
+    "name": "아토베리어 365 크림",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/i1qNzQSm9Q",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_016.jpg",
+    "tags": [
+      "올리브영 장벽크림",
+      "세라마이드 판테놀",
+      "피부과 의사 추천"
+    ],
+    "released_at": "2026-12-02 19:31:20.884073+09:00",
+    "video_id": "GwxTSEcMozo"
+  },
+  {
     "num": 26,
     "episode_id": "26_hangain_medicube_pdrn_cream",
     "celeb": "한가인",

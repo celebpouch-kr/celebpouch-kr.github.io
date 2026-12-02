@@ -11,6 +11,7 @@
 ## 등록 제품 목록 (최신순)
 | 번호 | 셀럽 | 제품 정식명 | 상세 URL | 원본 영상 URL |
 | --- | --- | --- | --- | --- |
+| 16 | 피부과 의사 | 에스트라 (AESTURA) 아토베리어 365 크림 | https://celebpouch-kr.github.io/p/16/ | https://www.youtube.com/watch?v=aFkdeokjw7I |
 | 26 | 한가인 | 메디큐브 (medicube) PDRN 핑크 콜라겐 캡슐 크림 | https://celebpouch-kr.github.io/p/26/ | https://www.youtube.com/watch?v=SiOlIRXQ9S8 |
 | 13 | 피부과 전문의 | 라로슈포제 (La Roche-Posay) 유비데아 안뗄리오스 멜트인 크림 | https://celebpouch-kr.github.io/p/13/ | https://www.youtube.com/watch?v=F1npP23Kq1I |
 | 14 | 류혜영 | 세타필 (Cetaphil) 모이스춰라이징 크림 | https://celebpouch-kr.github.io/p/14/ | https://www.youtube.com/watch?v=TrKwoRW5x48 |
