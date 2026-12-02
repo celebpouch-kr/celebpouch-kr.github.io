@@ -1,5 +1,24 @@
 [
   {
+    "num": 26,
+    "episode_id": "26_hangain_medicube_pdrn_cream",
+    "celeb": "한가인",
+    "brand": "메디큐브 (medicube)",
+    "name": "PDRN 핑크 콜라겐 캡슐 크림",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/i4gLGJgQmW",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_026.jpg",
+    "tags": [
+      "한가인 크림",
+      "연어 PDRN",
+      "탄력 물광"
+    ],
+    "released_at": "2026-12-02 12:00:53.492076+09:00",
+    "video_id": "mGBoBW3laFw"
+  },
+  {
     "num": 13,
     "episode_id": "13_drkim_larocheposay_sun",
     "celeb": "피부과 전문의",
