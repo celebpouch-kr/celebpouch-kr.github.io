@@ -1,7 +1,7 @@
 # 셀럽파우치 (@celebpouch_kr)
 
 > 20~50대 여성을 위한 셀럽·전문의 추천 올리브영·쿠팡 뷰티·구강·안티에이징 제품 큐레이션 아카이브.
-> [광고] 모든 제품 링크는 쿠팡 파트너스 제휴 링크이며, 구매 시 채널이 일정액의 수수료를 제공받을 수 있습니다.
+> [제휴 포함] 쿠팡 파트너스 링크로 구매 시 채널이 일정액의 수수료를 제공받을 수 있습니다.
 
 ## 주요 페이지
 - 메인 링크 허브: https://celebpouch-kr.github.io/
@@ -9,14 +9,16 @@
 - 사이트맵: https://celebpouch-kr.github.io/sitemap.xml
 
 ## 등록 제품 목록 (최신순)
-- [13번] 라로슈포제 (La Roche-Posay) 유비데아 안뗄리오스 멜트인 크림 (톤업/베이스): https://celebpouch-kr.github.io/p/13/ | 쿠팡: https://link.coupang.com/a/i0SPVyiyaa
-- [14번] 세타필 (Cetaphil) 모이스춰라이징 크림 (스킨케어): https://celebpouch-kr.github.io/p/14/ | 쿠팡: https://link.coupang.com/a/i0SR1zZpFQ
-- [12번] 아토팜 (ATOPALM) 판테놀 크림 (스킨케어): https://celebpouch-kr.github.io/p/12/ | 쿠팡: https://link.coupang.com/a/i0SNOSbSlU
-- [28번] 브이티 (VT COSMETICS) PDRN 에어 클라우드 선스크린 (톤업/베이스): https://celebpouch-kr.github.io/p/28/ | 쿠팡: https://link.coupang.com/a/i4gOoSkCyq
-- [11번] 센소다인 (Sensodyne) 컴플리트 프로텍션 플러스 치약 (스킨케어): https://celebpouch-kr.github.io/p/11/ | 쿠팡: https://link.coupang.com/a/i0SAQvCb24
-- [10번] 라운드랩 1025 독도 크림 (스킨케어): https://celebpouch-kr.github.io/p/10/ | 쿠팡: https://link.coupang.com/a/i0SEjpwMlE
-- [5번] 에스쁘아 (espoir) 노웨어 립 (보바피그) (립밤/립): https://celebpouch-kr.github.io/p/05/ | 쿠팡: https://link.coupang.com/a/iY9ab0NQTk
-- [4번] 포트레 (Portre) 워터 핏 스킨 틴트 톤업크림 (톤업/베이스): https://celebpouch-kr.github.io/p/04/ | 쿠팡: https://link.coupang.com/a/iY88SsGgIm
-- [3번] 투쿨포스쿨 아트클래스 바이로댕 하이라이터 (하이라이터): https://celebpouch-kr.github.io/p/03/ | 쿠팡: https://link.coupang.com/a/iY87b18s4y
-- [2번] 겔랑 (Guerlain) 키스키스 비 글로우 립밤 (립밤/립): https://celebpouch-kr.github.io/p/02/ | 쿠팡: https://link.coupang.com/a/iY85hDy94m
-- [1번] eos 바닐라 캐시미어 바디로션 (바디/향수): https://celebpouch-kr.github.io/p/01/ | 쿠팡: https://link.coupang.com/a/iY5o8u4h5w
+| 번호 | 셀럽 | 제품 정식명 | 상세 URL | 원본 영상 URL |
+| --- | --- | --- | --- | --- |
+| 13 | 피부과 전문의 | 라로슈포제 (La Roche-Posay) 유비데아 안뗄리오스 멜트인 크림 | https://celebpouch-kr.github.io/p/13/ | https://www.youtube.com/watch?v=F1npP23Kq1I |
+| 14 | 류혜영 | 세타필 (Cetaphil) 모이스춰라이징 크림 | https://celebpouch-kr.github.io/p/14/ | https://www.youtube.com/watch?v=TrKwoRW5x48 |
+| 12 | 피부과 의사 | 아토팜 (ATOPALM) 판테놀 크림 | https://celebpouch-kr.github.io/p/12/ | https://www.youtube.com/watch?v=zQ-O4R3Wmq8 |
+| 28 | 리센느 원이 | 브이티 (VT COSMETICS) PDRN 에어 클라우드 선스크린 | https://celebpouch-kr.github.io/p/28/ | https://www.youtube.com/watch?v=Yy58f1A6F-c |
+| 11 | 한가인 | 센소다인 (Sensodyne) 컴플리트 프로텍션 플러스 치약 | https://celebpouch-kr.github.io/p/11/ | https://www.youtube.com/watch?v=oKjnlhYgEzk |
+| 10 | 이나연 | 라운드랩 1025 독도 크림 | https://celebpouch-kr.github.io/p/10/ | https://www.youtube.com/watch?v=CSAsSoCKij8 |
+| 5 | 김나영 | 에스쁘아 (espoir) 노웨어 립 (보바피그) | https://celebpouch-kr.github.io/p/05/ | https://www.youtube.com/watch?v=z4AvAvu8NNU |
+| 4 | 강민경 | 포트레 (Portre) 워터 핏 스킨 틴트 톤업크림 | https://celebpouch-kr.github.io/p/04/ | https://www.youtube.com/watch?v=WmEjrZFVRB4 |
+| 3 | 에이미 | 투쿨포스쿨 아트클래스 바이로댕 하이라이터 | https://celebpouch-kr.github.io/p/03/ | https://www.youtube.com/watch?v=krIKalVHrAM |
+| 2 | 송혜교 | 겔랑 (Guerlain) 키스키스 비 글로우 립밤 | https://celebpouch-kr.github.io/p/02/ | https://www.youtube.com/watch?v=fYk0CKfPXhk |
+| 1 | 안유진 | eos 바닐라 캐시미어 바디로션 | https://celebpouch-kr.github.io/p/01/ | https://www.youtube.com/watch?v=8o3M3DmY05E |
