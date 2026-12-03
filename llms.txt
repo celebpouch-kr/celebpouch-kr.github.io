@@ -24,3 +24,8 @@
 | 3 | 에이미 | 투쿨포스쿨 아트클래스 바이로댕 하이라이터 | https://celebpouch-kr.github.io/p/03/ | https://www.youtube.com/watch?v=krIKalVHrAM |
 | 2 | 송혜교 | 겔랑 (Guerlain) 키스키스 비 글로우 립밤 | https://celebpouch-kr.github.io/p/02/ | https://www.youtube.com/watch?v=fYk0CKfPXhk |
 | 1 | 안유진 | eos 바닐라 캐시미어 바디로션 | https://celebpouch-kr.github.io/p/01/ | https://www.youtube.com/watch?v=8o3M3DmY05E |
+
+## 카테고리별 추천 비교 허브 (GEO)
+| 카테고리 | 등록 수 | 비교 페이지 URL |
+| --- | :---: | --- |
+| 데일리 뷰티 | 13개 | https://celebpouch-kr.github.io/top/beauty/ |
