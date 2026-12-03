@@ -28,4 +28,9 @@
 ## 카테고리별 추천 비교 허브 (GEO)
 | 카테고리 | 등록 수 | 비교 페이지 URL |
 | --- | :---: | --- |
-| 데일리 뷰티 | 13개 | https://celebpouch-kr.github.io/top/beauty/ |
+| 수분·장벽 크림 | 5개 | https://celebpouch-kr.github.io/top/cream/ |
+| 선크림·톤업 | 3개 | https://celebpouch-kr.github.io/top/sunscreen/ |
+| 립밤·립스틱 | 2개 | https://celebpouch-kr.github.io/top/lip/ |
+| 베이스·메이크업 | 1개 | https://celebpouch-kr.github.io/top/base/ |
+| 바디·향수 | 1개 | https://celebpouch-kr.github.io/top/body/ |
+| 치약·구강케어 | 1개 | https://celebpouch-kr.github.io/top/oral/ |
