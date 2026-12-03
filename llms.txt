@@ -11,6 +11,7 @@
 ## 등록 제품 목록 (최신순)
 | 번호 | 셀럽 | 제품 정식명 | 상세 URL | 원본 영상 URL |
 | --- | --- | --- | --- | --- |
+| 15 |  | 닥터지 (Dr.G) 레드 블레미쉬 클리어 수딩 크림 | https://celebpouch-kr.github.io/p/15/ | https://www.youtube.com/watch?v=8b8HnOhthbY |
 | 16 | 피부과 의사 | 에스트라 (AESTURA) 아토베리어 365 크림 | https://celebpouch-kr.github.io/p/16/ | https://www.youtube.com/watch?v=aFkdeokjw7I |
 | 26 | 한가인 | 메디큐브 (medicube) PDRN 핑크 콜라겐 캡슐 크림 | https://celebpouch-kr.github.io/p/26/ | https://www.youtube.com/watch?v=SiOlIRXQ9S8 |
 | 13 | 피부과 전문의 | 라로슈포제 (La Roche-Posay) 유비데아 안뗄리오스 멜트인 크림 | https://celebpouch-kr.github.io/p/13/ | https://www.youtube.com/watch?v=F1npP23Kq1I |
@@ -28,7 +29,7 @@
 ## 카테고리별 추천 비교 허브 (GEO)
 | 카테고리 | 등록 수 | 비교 페이지 URL |
 | --- | :---: | --- |
-| 수분·장벽 크림 | 5개 | https://celebpouch-kr.github.io/top/cream/ |
+| 수분·장벽 크림 | 6개 | https://celebpouch-kr.github.io/top/cream/ |
 | 선크림·톤업 | 3개 | https://celebpouch-kr.github.io/top/sunscreen/ |
 | 립밤·립스틱 | 2개 | https://celebpouch-kr.github.io/top/lip/ |
 | 베이스·메이크업 | 1개 | https://celebpouch-kr.github.io/top/base/ |

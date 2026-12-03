@@ -1,5 +1,24 @@
 [
   {
+    "num": 15,
+    "episode_id": "15_yujung_drg_soothing_cream",
+    "celeb": "",
+    "brand": "닥터지 (Dr.G)",
+    "name": "레드 블레미쉬 클리어 수딩 크림",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/i0STDwM5YW",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_015.jpg",
+    "tags": [
+      "올영 1위 수분크림",
+      "쿨링 진정",
+      "공병 N통째"
+    ],
+    "released_at": "2026-12-03 12:00:46.421800+09:00",
+    "video_id": "y6pb1sGe8D0"
+  },
+  {
     "num": 16,
     "episode_id": "16_drchoi_aestura_cream",
     "celeb": "피부과 의사",
