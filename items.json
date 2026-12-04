@@ -1,5 +1,24 @@
 [
   {
+    "num": 30,
+    "episode_id": "30_rescene_minami_peripera_brow",
+    "celeb": "리센느 미나미",
+    "brand": "페리페라 (peripera)",
+    "name": "스피디 스키니 브로우",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/i4gSdQo37k",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_030.jpg",
+    "tags": [
+      "리센느 미나미",
+      "페리페라 브로우",
+      "아이돌 파우치"
+    ],
+    "released_at": "2026-12-04 12:00:53.259679+09:00",
+    "video_id": "CCfpcjFBiK4"
+  },
+  {
     "num": 17,
     "episode_id": "17_drkim_aestura_sun",
     "celeb": "피부과 의사",

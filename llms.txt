@@ -11,6 +11,7 @@
 ## 등록 제품 목록 (최신순)
 | 번호 | 셀럽 | 제품 정식명 | 상세 URL | 원본 영상 URL |
 | --- | --- | --- | --- | --- |
+| 30 | 리센느 미나미 | 페리페라 (peripera) 스피디 스키니 브로우 | https://celebpouch-kr.github.io/p/30/ | https://www.youtube.com/watch?v=V-Tz0gvDiG4 |
 | 17 | 피부과 의사 | 에스트라 (AESTURA) 더마UV365 장벽수분 무기자차 선크림 | https://celebpouch-kr.github.io/p/17/ | https://www.youtube.com/watch?v=9eKeRX-gmO8 |
 | 15 |  | 닥터지 (Dr.G) 레드 블레미쉬 클리어 수딩 크림 | https://celebpouch-kr.github.io/p/15/ | https://www.youtube.com/watch?v=8b8HnOhthbY |
 | 16 | 피부과 의사 | 에스트라 (AESTURA) 아토베리어 365 크림 | https://celebpouch-kr.github.io/p/16/ | https://www.youtube.com/watch?v=aFkdeokjw7I |
@@ -32,7 +33,7 @@
 | --- | :---: | --- |
 | 수분·장벽 크림 | 6개 | https://celebpouch-kr.github.io/top/cream/ |
 | 선크림·톤업 | 4개 | https://celebpouch-kr.github.io/top/sunscreen/ |
+| 베이스·메이크업 | 2개 | https://celebpouch-kr.github.io/top/base/ |
 | 립밤·립스틱 | 2개 | https://celebpouch-kr.github.io/top/lip/ |
-| 베이스·메이크업 | 1개 | https://celebpouch-kr.github.io/top/base/ |
 | 바디·향수 | 1개 | https://celebpouch-kr.github.io/top/body/ |
 | 치약·구강케어 | 1개 | https://celebpouch-kr.github.io/top/oral/ |
