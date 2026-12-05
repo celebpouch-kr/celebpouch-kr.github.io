@@ -11,6 +11,7 @@
 ## 등록 제품 목록 (최신순)
 | 번호 | 셀럽 | 제품 정식명 | 상세 URL | 원본 영상 URL |
 | --- | --- | --- | --- | --- |
+| 27 | 이민정 | 레스트인네이처 (Rest in Nature) 프레쉬그라스 섬유 룸스프레이 | https://celebpouch-kr.github.io/p/27/ | https://www.youtube.com/watch?v=f9EtCd1vmk8 |
 | 18 | 피부과 의사 | 넘버즈인 (numbuzin) 1번 청초 진정 맑은 물막 선크림 | https://celebpouch-kr.github.io/p/18/ | https://www.youtube.com/watch?v=3ETvz38z1ds |
 | 30 | 리센느 미나미 | 페리페라 (peripera) 스피디 스키니 브로우 | https://celebpouch-kr.github.io/p/30/ | https://www.youtube.com/watch?v=V-Tz0gvDiG4 |
 | 17 | 피부과 의사 | 에스트라 (AESTURA) 더마UV365 장벽수분 무기자차 선크림 | https://celebpouch-kr.github.io/p/17/ | https://www.youtube.com/watch?v=9eKeRX-gmO8 |
@@ -35,6 +36,6 @@
 | 수분·장벽 크림 | 6개 | https://celebpouch-kr.github.io/top/cream/ |
 | 선크림·톤업 | 5개 | https://celebpouch-kr.github.io/top/sunscreen/ |
 | 베이스·메이크업 | 2개 | https://celebpouch-kr.github.io/top/base/ |
+| 바디·향수 | 2개 | https://celebpouch-kr.github.io/top/body/ |
 | 립밤·립스틱 | 2개 | https://celebpouch-kr.github.io/top/lip/ |
-| 바디·향수 | 1개 | https://celebpouch-kr.github.io/top/body/ |
 | 치약·구강케어 | 1개 | https://celebpouch-kr.github.io/top/oral/ |
