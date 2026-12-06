@@ -11,6 +11,7 @@
 ## 등록 제품 목록 (최신순)
 | 번호 | 셀럽 | 제품 정식명 | 상세 URL | 원본 영상 URL |
 | --- | --- | --- | --- | --- |
+| 31 | 아일릿 모카 | 수면 케어 저자극 에어홀 입벌림 방지 테이프 (32매) | https://celebpouch-kr.github.io/p/31/ | https://www.youtube.com/watch?v=I1Z9BCB_umg |
 | 19 | 동안 의사 | 닥터지 (Dr.G) 그린 마일드 업 선 플러스 | https://celebpouch-kr.github.io/p/19/ | https://www.youtube.com/watch?v=HKRgghQ3O9Q |
 | 27 | 이민정 | 레스트인네이처 (Rest in Nature) 프레쉬그라스 섬유 룸스프레이 | https://celebpouch-kr.github.io/p/27/ | https://www.youtube.com/watch?v=f9EtCd1vmk8 |
 | 18 | 피부과 의사 | 넘버즈인 (numbuzin) 1번 청초 진정 맑은 물막 선크림 | https://celebpouch-kr.github.io/p/18/ | https://www.youtube.com/watch?v=3ETvz38z1ds |
@@ -39,4 +40,5 @@
 | 베이스·메이크업 | 2개 | https://celebpouch-kr.github.io/top/base/ |
 | 바디·향수 | 2개 | https://celebpouch-kr.github.io/top/body/ |
 | 립밤·립스틱 | 2개 | https://celebpouch-kr.github.io/top/lip/ |
+| 데일리 뷰티 | 1개 | https://celebpouch-kr.github.io/top/beauty/ |
 | 치약·구강케어 | 1개 | https://celebpouch-kr.github.io/top/oral/ |
