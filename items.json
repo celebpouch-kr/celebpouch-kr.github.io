@@ -1,5 +1,24 @@
 [
   {
+    "num": 20,
+    "episode_id": "20_dentist_vussen28_toothpaste",
+    "celeb": "치과의사",
+    "brand": "뷰센 (VUSSEN)",
+    "name": "28 치아 미백 치약",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/i1rmyfbjeC",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_020.jpg",
+    "tags": [
+      "올리브영 미백치약",
+      "과산화수소 2.8%",
+      "치과의사 추천"
+    ],
+    "released_at": "2026-12-06 19:30:47.862423+09:00",
+    "video_id": "erzADUKO9tc"
+  },
+  {
     "num": 31,
     "episode_id": "31_illit_moka_mouth_tape",
     "celeb": "아일릿 모카",
