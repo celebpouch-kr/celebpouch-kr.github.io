@@ -11,6 +11,7 @@
 ## 등록 제품 목록 (최신순)
 | 번호 | 셀럽 | 제품 정식명 | 상세 URL | 원본 영상 URL |
 | --- | --- | --- | --- | --- |
+| 46 | 블랙핑크 지수 | 디올 (Dior) 어딕트 립 글로우 | https://celebpouch-kr.github.io/p/46/ | https://www.youtube.com/watch?v=kwI4Cuhrzz0 |
 | 29 | 한가인 | 려 (RYO) 루트젠 탈모증상전문케어 두피 에센스 | https://celebpouch-kr.github.io/p/29/ | https://www.youtube.com/watch?v=oKjnlhYgEzk |
 | 20 | 치과의사 | 뷰센 (VUSSEN) 28 치아 미백 치약 | https://celebpouch-kr.github.io/p/20/ | https://www.youtube.com/watch?v=LY1g9ZV25fQ |
 | 31 | 아일릿 모카 | 수면 케어 저자극 에어홀 입벌림 방지 테이프 (32매) | https://celebpouch-kr.github.io/p/31/ | https://www.youtube.com/watch?v=I1Z9BCB_umg |
@@ -39,9 +40,9 @@
 | --- | :---: | --- |
 | 수분·장벽 크림 | 6개 | https://celebpouch-kr.github.io/top/cream/ |
 | 선크림·톤업 | 6개 | https://celebpouch-kr.github.io/top/sunscreen/ |
+| 립밤·립스틱 | 3개 | https://celebpouch-kr.github.io/top/lip/ |
 | 베이스·메이크업 | 2개 | https://celebpouch-kr.github.io/top/base/ |
 | 바디·향수 | 2개 | https://celebpouch-kr.github.io/top/body/ |
-| 립밤·립스틱 | 2개 | https://celebpouch-kr.github.io/top/lip/ |
 | 치약·구강케어 | 2개 | https://celebpouch-kr.github.io/top/oral/ |
 | 데일리 뷰티 | 1개 | https://celebpouch-kr.github.io/top/beauty/ |
 | 세럼·앰플 | 1개 | https://celebpouch-kr.github.io/top/serum/ |
