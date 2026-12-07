@@ -1,5 +1,24 @@
 [
   {
+    "num": 21,
+    "episode_id": "21_dentist_drtung_floss",
+    "celeb": "치과의사",
+    "brand": "닥터텅스 (Dr.Tung's)",
+    "name": "스마트 치실",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/i1qU3MMo1I",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_021.jpg",
+    "tags": [
+      "올리브영 1위 치실",
+      "치태 제거",
+      "치과의사 직접 쓰는"
+    ],
+    "released_at": "2026-12-07 19:30:52.923306+09:00",
+    "video_id": "MsktDSO0xKk"
+  },
+  {
     "num": 46,
     "episode_id": "46_jisoo_dior_lip_glow",
     "celeb": "블랙핑크 지수",
