@@ -1,5 +1,24 @@
 [
   {
+    "num": 49,
+    "episode_id": "49_chaejungan_jsm_cushion_blush",
+    "celeb": "배우 채정안",
+    "brand": "정샘물 (JUNGSAEMMOOL)",
+    "name": "아티스트 쿠션 블러쉬",
+    "price": "",
+    "category": "하이라이터",
+    "url": "https://link.coupang.com/a/jiQ5fTBxLw",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_049.jpg",
+    "tags": [
+      "채정안 블러셔",
+      "정샘물 쿠션 블러쉬",
+      "쿠션 블러셔"
+    ],
+    "released_at": "2026-12-08 20:00:00+09:00",
+    "video_id": "KIeFP2fDpc8"
+  },
+  {
     "num": 22,
     "episode_id": "22_dentist_curaprox_toothbrush",
     "celeb": "치과의사",

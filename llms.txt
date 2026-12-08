@@ -11,6 +11,7 @@
 ## 등록 제품 목록 (최신순)
 | 번호 | 셀럽 | 제품 정식명 | 상세 URL | 원본 영상 URL |
 | --- | --- | --- | --- | --- |
+| 49 | 배우 채정안 | 정샘물 (JUNGSAEMMOOL) 아티스트 쿠션 블러쉬 | https://celebpouch-kr.github.io/p/49/ | https://www.youtube.com/watch?v=YzbIe-JrnLE |
 | 22 | 치과의사 | 큐라프록스 (CURAPROX) CS 5460 초극세모 칫솔 | https://celebpouch-kr.github.io/p/22/ | https://www.youtube.com/watch?v=h5j_WO1Tkew |
 | 32 | 장원영 샤워법 | 만타 (MANTA) 만타 헬시 헤어 브러시 (장원영 빗) | https://celebpouch-kr.github.io/p/32/ | https://www.youtube.com/watch?v=5rEaUIO_lzI |
 | 48 | 배우 문가영 | 디올 (Dior) 디올 옴므 인텐스 오 드 퍼퓸 | https://celebpouch-kr.github.io/p/48/ | https://www.youtube.com/watch?v=yHHY-fq9XWE |
@@ -45,8 +46,8 @@
 | --- | :---: | --- |
 | 수분·장벽 크림 | 6개 | https://celebpouch-kr.github.io/top/cream/ |
 | 선크림·톤업 | 6개 | https://celebpouch-kr.github.io/top/sunscreen/ |
+| 베이스·메이크업 | 4개 | https://celebpouch-kr.github.io/top/base/ |
 | 치약·구강케어 | 4개 | https://celebpouch-kr.github.io/top/oral/ |
-| 베이스·메이크업 | 3개 | https://celebpouch-kr.github.io/top/base/ |
 | 바디·향수 | 3개 | https://celebpouch-kr.github.io/top/body/ |
 | 립밤·립스틱 | 3개 | https://celebpouch-kr.github.io/top/lip/ |
 | 데일리 뷰티 | 1개 | https://celebpouch-kr.github.io/top/beauty/ |
