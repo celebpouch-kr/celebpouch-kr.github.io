@@ -1,5 +1,43 @@
 [
   {
+    "num": 32,
+    "episode_id": "32_wonyoung_manta_brush",
+    "celeb": "장원영 샤워법",
+    "brand": "만타 (MANTA)",
+    "name": "만타 헬시 헤어 브러시 (장원영 빗)",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/i4jakwrJsa",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_032.jpg",
+    "tags": [
+      "장원영 빗",
+      "만타 브러시",
+      "두피 마사지"
+    ],
+    "released_at": "2026-12-08 12:30:00+09:00",
+    "video_id": "qTdsFhlyTJ4"
+  },
+  {
+    "num": 48,
+    "episode_id": "48_moongayoung_dior_homme_perfume",
+    "celeb": "배우 문가영",
+    "brand": "디올 (Dior)",
+    "name": "디올 옴므 인텐스 오 드 퍼퓸",
+    "price": "",
+    "category": "바디/향수",
+    "url": "https://link.coupang.com/a/jiN6BU0oCG",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_048.jpg",
+    "tags": [
+      "문가영 향수",
+      "디올 옴므",
+      "중성 향수"
+    ],
+    "released_at": "2026-12-08 12:30:00+09:00",
+    "video_id": "8y7tJF5Mk-g"
+  },
+  {
     "num": 47,
     "episode_id": "47_wonhee_romand_blush",
     "celeb": "아일릿 원희",
