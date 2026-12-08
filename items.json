@@ -1,5 +1,24 @@
 [
   {
+    "num": 22,
+    "episode_id": "22_dentist_curaprox_toothbrush",
+    "celeb": "치과의사",
+    "brand": "큐라프록스 (CURAPROX)",
+    "name": "CS 5460 초극세모 칫솔",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/i1rn3v68c0",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_022.jpg",
+    "tags": [
+      "스위스 칫솔",
+      "잇몸 보호 칫솔",
+      "치과의사 직접 쓰는"
+    ],
+    "released_at": "2026-12-08 19:30:51.284062+09:00",
+    "video_id": "mSxPkwjyibU"
+  },
+  {
     "num": 32,
     "episode_id": "32_wonyoung_manta_brush",
     "celeb": "장원영 샤워법",
