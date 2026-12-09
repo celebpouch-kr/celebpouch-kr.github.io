@@ -1,5 +1,62 @@
 [
   {
+    "num": 34,
+    "episode_id": "34_hangain_medicube_pdrn_mist",
+    "celeb": "한가인",
+    "brand": "메디큐브 (medicube)",
+    "name": "PDRN 핑크 젤리 미스트",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/i4jc3NT1TE",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_034.jpg",
+    "tags": [
+      "한가인 미스트",
+      "청담샵 물광",
+      "PDRN 젤리미스트"
+    ],
+    "released_at": "2026-12-09 12:30:00+09:00",
+    "video_id": "X89ZNlrp_mE"
+  },
+  {
+    "num": 50,
+    "episode_id": "50_scarlet_uiq_cleansing_balm",
+    "celeb": "화장품 개발자",
+    "brand": "유이크 (UIQ)",
+    "name": "바이옴 베리어 콜라겐 퍼밍 클렌징 밤",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/jktPfkcURU",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_050.jpg",
+    "tags": [
+      "유이크 클렌징밤",
+      "클렌징밤 추천",
+      "올리브영 클렌징"
+    ],
+    "released_at": "2026-12-09 12:30:00+09:00",
+    "video_id": "QVS7IIYmi-g"
+  },
+  {
+    "num": 52,
+    "episode_id": "52_scarlet_illiyoon_acne_bodywash",
+    "celeb": "화장품 개발자",
+    "brand": "일리윤 (ILLIYOON)",
+    "name": "시카 아크네 바디워시",
+    "price": "",
+    "category": "바디/향수",
+    "url": "https://link.coupang.com/a/jkzHQap3m0",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_052.jpg",
+    "tags": [
+      "등드름 바디워시",
+      "일리윤 바디워시",
+      "올리브영 바디워시"
+    ],
+    "released_at": "2026-12-09 12:30:00+09:00",
+    "video_id": "rC_BkJxlxu0"
+  },
+  {
     "num": 49,
     "episode_id": "49_chaejungan_jsm_cushion_blush",
     "celeb": "배우 채정안",
