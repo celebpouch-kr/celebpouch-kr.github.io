@@ -11,6 +11,9 @@
 ## 등록 제품 목록 (최신순)
 | 번호 | 셀럽 | 제품 정식명 | 상세 URL | 원본 영상 URL |
 | --- | --- | --- | --- | --- |
+| 23 | 치과의사 | 라덴스 (RADENS) 안심 혀클리너 | https://celebpouch-kr.github.io/p/23/ | https://www.youtube.com/watch?v=h5j_WO1Tkew |
+| 51 | 트와이스 지효 | 레이어랩 (LAYERLAB) 콜세지 수분크림 | https://celebpouch-kr.github.io/p/51/ | https://www.youtube.com/watch?v=8B4At3JPuho |
+| 53 | 트와이스 사나 | 달바 (d'Alba) 화이트 트러플 세럼 앤 크림 모델링 마스크 | https://celebpouch-kr.github.io/p/53/ | https://www.youtube.com/watch?v=_soNyHcDXHs |
 | 34 | 한가인 | 메디큐브 (medicube) PDRN 핑크 젤리 미스트 | https://celebpouch-kr.github.io/p/34/ | https://www.youtube.com/watch?v=SiOlIRXQ9S8 |
 | 50 | 화장품 개발자 | 유이크 (UIQ) 바이옴 베리어 콜라겐 퍼밍 클렌징 밤 | https://celebpouch-kr.github.io/p/50/ | https://www.youtube.com/watch?v=5rEaUIO_lzI |
 | 52 | 화장품 개발자 | 일리윤 (ILLIYOON) 시카 아크네 바디워시 | https://celebpouch-kr.github.io/p/52/ | https://www.youtube.com/watch?v=5rEaUIO_lzI |
@@ -47,12 +50,12 @@
 ## 카테고리별 추천 비교 허브 (GEO)
 | 카테고리 | 등록 수 | 비교 페이지 URL |
 | --- | :---: | --- |
-| 수분·장벽 크림 | 6개 | https://celebpouch-kr.github.io/top/cream/ |
+| 수분·장벽 크림 | 7개 | https://celebpouch-kr.github.io/top/cream/ |
 | 선크림·톤업 | 6개 | https://celebpouch-kr.github.io/top/sunscreen/ |
+| 치약·구강케어 | 5개 | https://celebpouch-kr.github.io/top/oral/ |
 | 베이스·메이크업 | 4개 | https://celebpouch-kr.github.io/top/base/ |
 | 바디·향수 | 4개 | https://celebpouch-kr.github.io/top/body/ |
-| 치약·구강케어 | 4개 | https://celebpouch-kr.github.io/top/oral/ |
 | 립밤·립스틱 | 3개 | https://celebpouch-kr.github.io/top/lip/ |
+| 세럼·앰플 | 3개 | https://celebpouch-kr.github.io/top/serum/ |
 | 데일리 뷰티 | 2개 | https://celebpouch-kr.github.io/top/beauty/ |
-| 세럼·앰플 | 2개 | https://celebpouch-kr.github.io/top/serum/ |
 | 샴푸·두피케어 | 1개 | https://celebpouch-kr.github.io/top/hair/ |

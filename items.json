@@ -1,5 +1,62 @@
 [
   {
+    "num": 23,
+    "episode_id": "23_dentist_radens_tongue",
+    "celeb": "치과의사",
+    "brand": "라덴스 (RADENS)",
+    "name": "안심 혀클리너",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/i1rpGksNq0",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_023.jpg",
+    "tags": [
+      "입냄새 제거",
+      "백태 혀클리너",
+      "열탕소독 가능"
+    ],
+    "released_at": "2026-12-09 20:00:00+09:00",
+    "video_id": "8_DNtKNfO2k"
+  },
+  {
+    "num": 51,
+    "episode_id": "51_jihyo_layerlab_panthenol_cream",
+    "celeb": "트와이스 지효",
+    "brand": "레이어랩 (LAYERLAB)",
+    "name": "콜세지 수분크림",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/jkuf2VZ3nM",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_051.jpg",
+    "tags": [
+      "지효 크림",
+      "레이어랩 크림",
+      "악건성 크림"
+    ],
+    "released_at": "2026-12-09 20:00:00+09:00",
+    "video_id": "lM-F-Rzo1tU"
+  },
+  {
+    "num": 53,
+    "episode_id": "53_sana_dalba_modeling_mask",
+    "celeb": "트와이스 사나",
+    "brand": "달바 (d'Alba)",
+    "name": "화이트 트러플 세럼 앤 크림 모델링 마스크",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/jkAe6f6mRM",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_053.jpg",
+    "tags": [
+      "사나 모델링팩",
+      "달바 모델링팩",
+      "트와이스 사나"
+    ],
+    "released_at": "2026-12-09 20:00:00+09:00",
+    "video_id": "-khQ4Ealdcc"
+  },
+  {
     "num": 34,
     "episode_id": "34_hangain_medicube_pdrn_mist",
     "celeb": "한가인",
