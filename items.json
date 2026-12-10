@@ -1,5 +1,43 @@
 [
   {
+    "num": 35,
+    "episode_id": "35_leeminjung_soonsoo_phytoncide",
+    "celeb": "이민정",
+    "brand": "순수백과",
+    "name": "피톤치드 편백수 탈취 스프레이 500ml",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/i4jd6eHnxc",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_035.jpg",
+    "tags": [
+      "이민정 편백수",
+      "순수백과 피톤치드",
+      "침구 탈취"
+    ],
+    "released_at": "2026-12-10 12:30:00+09:00",
+    "video_id": "GMYdQuMLeHg"
+  },
+  {
+    "num": 54,
+    "episode_id": "54_parkjihyun_bibiang_handcream",
+    "celeb": "박지현",
+    "brand": "비비앙 (BIBIANG)",
+    "name": "니치 퍼퓸 핸드크림",
+    "price": "",
+    "category": "바디/향수",
+    "url": "https://link.coupang.com/a/jk1Cyjm1AW",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_054.jpg",
+    "tags": [
+      "박지현핸드크림",
+      "비비앙핸드크림",
+      "비누향핸드크림"
+    ],
+    "released_at": "2026-12-10 12:30:00+09:00",
+    "video_id": "y3ulgz8og-w"
+  },
+  {
     "num": 23,
     "episode_id": "23_dentist_radens_tongue",
     "celeb": "치과의사",
