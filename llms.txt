@@ -11,6 +11,7 @@
 ## 등록 제품 목록 (최신순)
 | 번호 | 셀럽 | 제품 정식명 | 상세 URL | 원본 영상 URL |
 | --- | --- | --- | --- | --- |
+| 36 | 블랙핑크 로제 | 입생로랑 (YSL Beauty) 러브샤인 캔디 글레이즈 컬러 밤 | https://celebpouch-kr.github.io/p/36/ | https://www.youtube.com/watch?v=KFxC_cdgyrk |
 | 35 | 이민정 | 순수백과 피톤치드 편백수 탈취 스프레이 500ml | https://celebpouch-kr.github.io/p/35/ | https://www.youtube.com/watch?v=f9EtCd1vmk8 |
 | 54 | 박지현 | 비비앙 (BIBIANG) 니치 퍼퓸 핸드크림 | https://celebpouch-kr.github.io/p/54/ | https://www.youtube.com/watch?v=NDyePWmIYeM |
 | 23 | 치과의사 | 라덴스 (RADENS) 안심 혀클리너 | https://celebpouch-kr.github.io/p/23/ | https://www.youtube.com/watch?v=h5j_WO1Tkew |
@@ -57,7 +58,7 @@
 | 선크림·톤업 | 6개 | https://celebpouch-kr.github.io/top/sunscreen/ |
 | 치약·구강케어 | 5개 | https://celebpouch-kr.github.io/top/oral/ |
 | 베이스·메이크업 | 4개 | https://celebpouch-kr.github.io/top/base/ |
-| 립밤·립스틱 | 3개 | https://celebpouch-kr.github.io/top/lip/ |
+| 립밤·립스틱 | 4개 | https://celebpouch-kr.github.io/top/lip/ |
 | 세럼·앰플 | 3개 | https://celebpouch-kr.github.io/top/serum/ |
 | 데일리 뷰티 | 2개 | https://celebpouch-kr.github.io/top/beauty/ |
 | 샴푸·두피케어 | 1개 | https://celebpouch-kr.github.io/top/hair/ |
