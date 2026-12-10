@@ -1,5 +1,43 @@
 [
   {
+    "num": 24,
+    "episode_id": "24_drchoi_peptide_ampoule",
+    "celeb": "피부과 의사",
+    "brand": "성분에디터 (SUNGBOON EDITOR)",
+    "name": "실크 펩타이드 EGF 리프팅 앰플",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/i1rroenS3M",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_024.jpg",
+    "tags": [
+      "바르는 보톡스 앰플",
+      "주름 탄력 케어",
+      "4050 안티에이징"
+    ],
+    "released_at": "2026-12-10 20:00:00+09:00",
+    "video_id": "bxvtWsj69Pk"
+  },
+  {
+    "num": 55,
+    "episode_id": "55_arang_fation_nosca9_serum",
+    "celeb": "",
+    "brand": "파티온 (FATION)",
+    "name": "노스카나인 트러블 세럼",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/jk1DIarj5w",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_055.jpg",
+    "tags": [
+      "파티온세럼",
+      "노스카나인",
+      "트러블세럼"
+    ],
+    "released_at": "2026-12-10 20:00:00+09:00",
+    "video_id": "dd4xAnpCm9s"
+  },
+  {
     "num": 36,
     "episode_id": "36_rose_ysl_candy_glaze_lipbalm",
     "celeb": "블랙핑크 로제",
