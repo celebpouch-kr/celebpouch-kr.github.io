@@ -11,6 +11,7 @@
 ## 등록 제품 목록 (최신순)
 | 번호 | 셀럽 | 제품 정식명 | 상세 URL | 원본 영상 URL |
 | --- | --- | --- | --- | --- |
+| 56 | 박정수 | 이노랩 (이노스킨랩) 멀티 프로텍션 선크림 | https://celebpouch-kr.github.io/p/56/ | https://www.youtube.com/watch?v=IjTVGH5SNZQ |
 | 33 | 디렉터파이 | 코스알엑스 (COSRX) 더 세라마이드 스킨 베리어 모이스처라이저 | https://celebpouch-kr.github.io/p/33/ | https://www.youtube.com/watch?v=TnYljVLgqN4 |
 | 24 | 피부과 의사 | 성분에디터 (SUNGBOON EDITOR) 실크 펩타이드 EGF 리프팅 앰플 | https://celebpouch-kr.github.io/p/24/ | https://www.youtube.com/watch?v=aFkdeokjw7I |
 | 55 |  | 파티온 (FATION) 노스카나인 트러블 세럼 | https://celebpouch-kr.github.io/p/55/ | https://www.youtube.com/watch?v=8Wc0UCqoG10 |
@@ -56,7 +57,7 @@
 | 카테고리 | 등록 수 | 비교 페이지 URL |
 | --- | :---: | --- |
 | 수분·장벽 크림 | 7개 | https://celebpouch-kr.github.io/top/cream/ |
-| 선크림·톤업 | 6개 | https://celebpouch-kr.github.io/top/sunscreen/ |
+| 선크림·톤업 | 7개 | https://celebpouch-kr.github.io/top/sunscreen/ |
 | 바디·향수 | 5개 | https://celebpouch-kr.github.io/top/body/ |
 | 치약·구강케어 | 5개 | https://celebpouch-kr.github.io/top/oral/ |
 | 세럼·앰플 | 5개 | https://celebpouch-kr.github.io/top/serum/ |

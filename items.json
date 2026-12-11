@@ -1,5 +1,24 @@
 [
   {
+    "num": 56,
+    "episode_id": "56_parkjungsoo_innolab_sunscreen",
+    "celeb": "박정수",
+    "brand": "이노랩 (이노스킨랩)",
+    "name": "멀티 프로텍션 선크림",
+    "price": "",
+    "category": "톤업/베이스",
+    "url": "https://link.coupang.com/a/jmgLpB8Svk",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_056.jpg",
+    "tags": [
+      "박정수선크림",
+      "이노랩선크림",
+      "눈안시린선크림"
+    ],
+    "released_at": "2026-12-11 12:30:00+09:00",
+    "video_id": "NMGCjJpHNCs"
+  },
+  {
     "num": 33,
     "episode_id": "33_directorpi_cosrx_ceramide",
     "celeb": "디렉터파이",
