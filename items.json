@@ -1,5 +1,24 @@
 [
   {
+    "num": 37,
+    "episode_id": "37_chaejungan_skin1004_calming_pad",
+    "celeb": "채정안",
+    "brand": "스킨1004 (SKIN1004)",
+    "name": "마다가스카르 센텔라 퀵 카밍 패드",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/i4qDnEP19U",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_037.jpg",
+    "tags": [
+      "채정안 패드",
+      "스킨1004",
+      "냉장고 진정팩"
+    ],
+    "released_at": "2026-12-12 12:00:55.718154+09:00",
+    "video_id": "saVe9us_uMQ"
+  },
+  {
     "num": 1,
     "episode_id": "01_yujin_eos_lotion",
     "celeb": "안유진",
@@ -795,7 +814,7 @@
       "투쿨포스쿨"
     ],
     "released_at": "2026-11-27 19:30:55.582431+09:00",
-    "video_id": "6K6lRjPTc0k"
+    "video_id": "q93X5R4lJ0M"
   },
   {
     "num": 2,
@@ -814,6 +833,6 @@
       "생얼 필수템"
     ],
     "released_at": "2026-11-27 15:00:45.818993+09:00",
-    "video_id": "oJKQiZoXOek"
+    "video_id": "Nz3zq2XflUA"
   }
 ]
