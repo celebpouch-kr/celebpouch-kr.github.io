@@ -1,5 +1,24 @@
 [
   {
+    "num": 1,
+    "episode_id": "01_yujin_eos_lotion",
+    "celeb": "안유진",
+    "brand": "eos",
+    "name": "바닐라 캐시미어 바디로션",
+    "price": "",
+    "category": "바디/향수",
+    "url": "https://link.coupang.com/a/iY5o8u4h5w",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_001.jpg",
+    "tags": [
+      "바닐라 캐시미어",
+      "미국 타겟 직구템",
+      "품절 대란"
+    ],
+    "released_at": "2026-12-13 20:49:24.584464+09:00",
+    "video_id": "OlMDoVpRdxg"
+  },
+  {
     "num": 39,
     "episode_id": "39_chaejungan_parnell_cicamanu_serum",
     "celeb": "채정안",
@@ -55,25 +74,6 @@
     ],
     "released_at": "2026-12-12 12:00:55.718154+09:00",
     "video_id": "saVe9us_uMQ"
-  },
-  {
-    "num": 1,
-    "episode_id": "01_yujin_eos_lotion",
-    "celeb": "안유진",
-    "brand": "eos",
-    "name": "바닐라 캐시미어 바디로션",
-    "price": "",
-    "category": "바디/향수",
-    "url": "https://link.coupang.com/a/iY5o8u4h5w",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_001.jpg",
-    "tags": [
-      "바닐라 캐시미어",
-      "미국 타겟 직구템",
-      "품절 대란"
-    ],
-    "released_at": "2026-12-11 20:00:00+09:00",
-    "video_id": "OlMDoVpRdxg"
   },
   {
     "num": 25,
