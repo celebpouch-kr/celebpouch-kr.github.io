@@ -1,5 +1,43 @@
 [
   {
+    "num": 41,
+    "episode_id": "41_hangain_ryo_volume_shampoo",
+    "celeb": "한가인",
+    "brand": "려 (RYO)",
+    "name": "루트젠 여성 맞춤 탈모증상전문케어 볼륨 샴푸",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/i5Bt57HVoy",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_041.jpg",
+    "tags": [
+      "한가인 샴푸",
+      "려 루트젠",
+      "여성 탈모 볼륨"
+    ],
+    "released_at": "2026-12-14 20:00:00+09:00",
+    "video_id": "Nw7ioem3LS4"
+  },
+  {
+    "num": 58,
+    "episode_id": "58_hyerimi_missha_clear_mascara",
+    "celeb": "이거 안 쓰는",
+    "brand": "미샤 (MISSHA)",
+    "name": "노 리터치 보정 마스카라 투명",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/jrrOETk85c",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_058.jpg",
+    "tags": [
+      "미샤보정카라",
+      "투명마스카라",
+      "청담샵꿀템"
+    ],
+    "released_at": "2026-12-14 20:00:00+09:00",
+    "video_id": "naKHKkzvWTE"
+  },
+  {
     "num": 40,
     "episode_id": "40_jihyo_tamburins_handcream",
     "celeb": "트와이스 지효",
