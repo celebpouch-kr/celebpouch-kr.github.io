@@ -1,5 +1,43 @@
 [
   {
+    "num": 43,
+    "episode_id": "43_wonyoung_treecell_night_shampoo",
+    "celeb": "장원영 샤워법",
+    "brand": "트리셀 (Treecell)",
+    "name": "나이트 콜라겐 샴푸",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/i4y9PQltv2",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_043.jpg",
+    "tags": [
+      "트리셀 샴푸",
+      "나이트 콜라겐",
+      "지성 두피 샴푸"
+    ],
+    "released_at": "2026-12-15 20:00:00+09:00",
+    "video_id": "km2V9Qp0HmA"
+  },
+  {
+    "num": 60,
+    "episode_id": "60_jaymee_amplen_ceramide_shot",
+    "celeb": "악건성",
+    "brand": "앰플엔 (AMPLE:N)",
+    "name": "세라마이드샷 앰플",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/jul8SIoNtA",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_060.jpg",
+    "tags": [
+      "세라마이드앰플",
+      "앰플엔세라마이드샷",
+      "악건성앰플"
+    ],
+    "released_at": "2026-12-15 20:00:00+09:00",
+    "video_id": "cEffhFhMoNY"
+  },
+  {
     "num": 42,
     "episode_id": "42_sana_refa_scalp_brush",
     "celeb": "트와이스 사나",

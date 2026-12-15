@@ -11,6 +11,8 @@
 ## 등록 제품 목록 (최신순)
 | 번호 | 셀럽 | 제품 정식명 | 상세 URL | 원본 영상 URL |
 | --- | --- | --- | --- | --- |
+| 43 | 장원영 샤워법 | 트리셀 (Treecell) 나이트 콜라겐 샴푸 | https://celebpouch-kr.github.io/p/43/ | https://www.youtube.com/watch?v=5rEaUIO_lzI |
+| 60 | 악건성 | 앰플엔 (AMPLE:N) 세라마이드샷 앰플 | https://celebpouch-kr.github.io/p/60/ | https://www.youtube.com/watch?v=AUuK7EBJVdM |
 | 42 | 트와이스 사나 | 리파 (ReFa) 하트 브러시 포 스칼프 | https://celebpouch-kr.github.io/p/42/ | https://www.youtube.com/watch?v=_soNyHcDXHs |
 | 59 | 이보영 | 코르테 (CORTHE) 더모 레쥬비네이션 리젤 | https://celebpouch-kr.github.io/p/59/ | https://www.youtube.com/watch?v=0NFnN_FueQU |
 | 41 | 한가인 | 려 (RYO) 루트젠 여성 맞춤 탈모증상전문케어 볼륨 샴푸 | https://celebpouch-kr.github.io/p/41/ | https://www.youtube.com/watch?v=oKjnlhYgEzk |
@@ -67,12 +69,12 @@
 ## 카테고리별 추천 비교 허브 (GEO)
 | 카테고리 | 등록 수 | 비교 페이지 URL |
 | --- | :---: | --- |
+| 세럼·앰플 | 9개 | https://celebpouch-kr.github.io/top/serum/ |
 | 데일리 뷰티 | 8개 | https://celebpouch-kr.github.io/top/beauty/ |
-| 세럼·앰플 | 8개 | https://celebpouch-kr.github.io/top/serum/ |
 | 바디·향수 | 7개 | https://celebpouch-kr.github.io/top/body/ |
 | 수분·장벽 크림 | 7개 | https://celebpouch-kr.github.io/top/cream/ |
 | 선크림·톤업 | 7개 | https://celebpouch-kr.github.io/top/sunscreen/ |
 | 치약·구강케어 | 5개 | https://celebpouch-kr.github.io/top/oral/ |
 | 베이스·메이크업 | 4개 | https://celebpouch-kr.github.io/top/base/ |
 | 립밤·립스틱 | 4개 | https://celebpouch-kr.github.io/top/lip/ |
-| 샴푸·두피케어 | 2개 | https://celebpouch-kr.github.io/top/hair/ |
+| 샴푸·두피케어 | 3개 | https://celebpouch-kr.github.io/top/hair/ |
