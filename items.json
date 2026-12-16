@@ -38,44 +38,6 @@
     "video_id": "OlMDoVpRdxg"
   },
   {
-    "num": 44,
-    "episode_id": "44_chaejungan_arocell_collagen_mask",
-    "celeb": "채정안",
-    "brand": "아로셀 (AROCELL)",
-    "name": "슈퍼 콜라겐 마스크",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i4zbwxBz52",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_044.jpg",
-    "tags": [
-      "채정안 마스크팩",
-      "아로셀 콜라겐",
-      "수면팩 쫀광"
-    ],
-    "released_at": "2026-12-16 12:30:00+09:00",
-    "video_id": "lbGunK3-NKc"
-  },
-  {
-    "num": 43,
-    "episode_id": "43_wonyoung_treecell_night_shampoo",
-    "celeb": "장원영 샤워법",
-    "brand": "트리셀 (Treecell)",
-    "name": "나이트 콜라겐 샴푸",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i4y9PQltv2",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_043.jpg",
-    "tags": [
-      "트리셀 샴푸",
-      "나이트 콜라겐",
-      "지성 두피 샴푸"
-    ],
-    "released_at": "2026-12-15 20:00:00+09:00",
-    "video_id": "km2V9Qp0HmA"
-  },
-  {
     "num": 60,
     "episode_id": "60_jaymee_amplen_ceramide_shot",
     "celeb": "악건성",
@@ -93,25 +55,6 @@
     ],
     "released_at": "2026-12-15 20:00:00+09:00",
     "video_id": "cEffhFhMoNY"
-  },
-  {
-    "num": 42,
-    "episode_id": "42_sana_refa_scalp_brush",
-    "celeb": "트와이스 사나",
-    "brand": "리파 (ReFa)",
-    "name": "하트 브러시 포 스칼프",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i5BnptHb1E",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_042.jpg",
-    "tags": [
-      "트와이스 사나",
-      "리파 두피브러시",
-      "하트 브러시"
-    ],
-    "released_at": "2026-12-15 12:30:00+09:00",
-    "video_id": "FUnHLW5CMgs"
   },
   {
     "num": 59,
@@ -133,25 +76,6 @@
     "video_id": "nS38DNoNK7Y"
   },
   {
-    "num": 41,
-    "episode_id": "41_hangain_ryo_volume_shampoo",
-    "celeb": "한가인",
-    "brand": "려 (RYO)",
-    "name": "루트젠 여성 맞춤 탈모증상전문케어 볼륨 샴푸",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i5Bt57HVoy",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_041.jpg",
-    "tags": [
-      "한가인 샴푸",
-      "려 루트젠",
-      "여성 탈모 볼륨"
-    ],
-    "released_at": "2026-12-14 20:00:00+09:00",
-    "video_id": "Nw7ioem3LS4"
-  },
-  {
     "num": 58,
     "episode_id": "58_hyerimi_missha_clear_mascara",
     "celeb": "이거 안 쓰는",
@@ -171,25 +95,6 @@
     "video_id": "naKHKkzvWTE"
   },
   {
-    "num": 40,
-    "episode_id": "40_jihyo_tamburins_handcream",
-    "celeb": "트와이스 지효",
-    "brand": "탬버린즈 (TAMBURINS)",
-    "name": "퍼퓸 핸드크림 라레",
-    "price": "",
-    "category": "바디/향수",
-    "url": "https://link.coupang.com/a/i5By3dFomi",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_040.jpg",
-    "tags": [
-      "트와이스 지효",
-      "탬버린즈 핸드크림",
-      "중성 우디향"
-    ],
-    "released_at": "2026-12-14 12:30:00+09:00",
-    "video_id": "UqKokrgIgTw"
-  },
-  {
     "num": 57,
     "episode_id": "57_leedahee_revitalash_lash",
     "celeb": "안 붙이는",
@@ -207,63 +112,6 @@
     ],
     "released_at": "2026-12-14 12:30:00+09:00",
     "video_id": "QJ5A-OQMLVU"
-  },
-  {
-    "num": 39,
-    "episode_id": "39_chaejungan_parnell_cicamanu_serum",
-    "celeb": "채정안",
-    "brand": "파넬 (Parnell)",
-    "name": "시카마누 92 세럼",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i4qFzHgin6",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_039.jpg",
-    "tags": [
-      "채정안 세럼",
-      "파넬 시카마누",
-      "올영 1위 진정"
-    ],
-    "released_at": "2026-12-13 20:00:00+09:00",
-    "video_id": "oSstKJENU5M"
-  },
-  {
-    "num": 38,
-    "episode_id": "38_sullyoon_bioderma_hydrabio_essence",
-    "celeb": "엔믹스 설윤",
-    "brand": "바이오더마 (BIODERMA)",
-    "name": "하이드라비오 에센스 로션",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i4qEq9woUe",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_038.jpg",
-    "tags": [
-      "설윤 에센스",
-      "바이오더마",
-      "화장 잘 먹는 기초"
-    ],
-    "released_at": "2026-12-13 12:00:51.616589+09:00",
-    "video_id": "KcHzwnFUADM"
-  },
-  {
-    "num": 37,
-    "episode_id": "37_chaejungan_skin1004_calming_pad",
-    "celeb": "채정안",
-    "brand": "스킨1004 (SKIN1004)",
-    "name": "마다가스카르 센텔라 퀵 카밍 패드",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i4qDnEP19U",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_037.jpg",
-    "tags": [
-      "채정안 패드",
-      "스킨1004",
-      "냉장고 진정팩"
-    ],
-    "released_at": "2026-12-12 12:00:55.718154+09:00",
-    "video_id": "saVe9us_uMQ"
   },
   {
     "num": 25,
@@ -304,25 +152,6 @@
     "video_id": "NMGCjJpHNCs"
   },
   {
-    "num": 33,
-    "episode_id": "33_directorpi_cosrx_ceramide",
-    "celeb": "디렉터파이",
-    "brand": "코스알엑스 (COSRX)",
-    "name": "더 세라마이드 스킨 베리어 모이스처라이저",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i4jbH7c4hU",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_033.jpg",
-    "tags": [
-      "디렉터파이 1위",
-      "세라마이드 장벽크림",
-      "겨울 보습"
-    ],
-    "released_at": "2026-12-11 12:01:00.270740+09:00",
-    "video_id": "AZa_KOhY2Rg"
-  },
-  {
     "num": 24,
     "episode_id": "24_drchoi_peptide_ampoule",
     "celeb": "피부과 의사",
@@ -359,44 +188,6 @@
     ],
     "released_at": "2026-12-10 20:00:00+09:00",
     "video_id": "dd4xAnpCm9s"
-  },
-  {
-    "num": 36,
-    "episode_id": "36_rose_ysl_candy_glaze_lipbalm",
-    "celeb": "블랙핑크 로제",
-    "brand": "입생로랑 (YSL Beauty)",
-    "name": "러브샤인 캔디 글레이즈 컬러 밤",
-    "price": "",
-    "category": "립밤/립",
-    "url": "https://link.coupang.com/a/i4qCe6weJg",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_036.jpg",
-    "tags": [
-      "로제 립밤",
-      "입생로랑 립밤",
-      "챙쫀핑"
-    ],
-    "released_at": "2026-12-10 19:31:41.584146+09:00",
-    "video_id": "02rIPg2KOQE"
-  },
-  {
-    "num": 35,
-    "episode_id": "35_leeminjung_soonsoo_phytoncide",
-    "celeb": "이민정",
-    "brand": "순수백과",
-    "name": "피톤치드 편백수 탈취 스프레이 500ml",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i4jd6eHnxc",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_035.jpg",
-    "tags": [
-      "이민정 편백수",
-      "순수백과 피톤치드",
-      "침구 탈취"
-    ],
-    "released_at": "2026-12-10 12:30:00+09:00",
-    "video_id": "GMYdQuMLeHg"
   },
   {
     "num": 54,
@@ -456,44 +247,6 @@
     "video_id": "lM-F-Rzo1tU"
   },
   {
-    "num": 53,
-    "episode_id": "53_sana_dalba_modeling_mask",
-    "celeb": "트와이스 사나",
-    "brand": "달바 (d'Alba)",
-    "name": "화이트 트러플 세럼 앤 크림 모델링 마스크",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/jkAe6f6mRM",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_053.jpg",
-    "tags": [
-      "사나 모델링팩",
-      "달바 모델링팩",
-      "트와이스 사나"
-    ],
-    "released_at": "2026-12-09 20:00:00+09:00",
-    "video_id": "-khQ4Ealdcc"
-  },
-  {
-    "num": 34,
-    "episode_id": "34_hangain_medicube_pdrn_mist",
-    "celeb": "한가인",
-    "brand": "메디큐브 (medicube)",
-    "name": "PDRN 핑크 젤리 미스트",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i4jc3NT1TE",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_034.jpg",
-    "tags": [
-      "한가인 미스트",
-      "청담샵 물광",
-      "PDRN 젤리미스트"
-    ],
-    "released_at": "2026-12-09 12:30:00+09:00",
-    "video_id": "X89ZNlrp_mE"
-  },
-  {
     "num": 50,
     "episode_id": "50_scarlet_uiq_cleansing_balm",
     "celeb": "화장품 개발자",
@@ -511,25 +264,6 @@
     ],
     "released_at": "2026-12-09 12:30:00+09:00",
     "video_id": "QVS7IIYmi-g"
-  },
-  {
-    "num": 52,
-    "episode_id": "52_scarlet_illiyoon_acne_bodywash",
-    "celeb": "화장품 개발자",
-    "brand": "일리윤 (ILLIYOON)",
-    "name": "시카 아크네 바디워시",
-    "price": "",
-    "category": "바디/향수",
-    "url": "https://link.coupang.com/a/jkzHQap3m0",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_052.jpg",
-    "tags": [
-      "등드름 바디워시",
-      "일리윤 바디워시",
-      "올리브영 바디워시"
-    ],
-    "released_at": "2026-12-09 12:30:00+09:00",
-    "video_id": "rC_BkJxlxu0"
   },
   {
     "num": 49,
@@ -568,25 +302,6 @@
     ],
     "released_at": "2026-12-08 19:30:51.284062+09:00",
     "video_id": "mSxPkwjyibU"
-  },
-  {
-    "num": 32,
-    "episode_id": "32_wonyoung_manta_brush",
-    "celeb": "장원영 샤워법",
-    "brand": "만타 (MANTA)",
-    "name": "만타 헬시 헤어 브러시 (장원영 빗)",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i4jakwrJsa",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_032.jpg",
-    "tags": [
-      "장원영 빗",
-      "만타 브러시",
-      "두피 마사지"
-    ],
-    "released_at": "2026-12-08 12:30:00+09:00",
-    "video_id": "qTdsFhlyTJ4"
   },
   {
     "num": 48,
@@ -663,25 +378,6 @@
     ],
     "released_at": "2026-12-07 12:30:00+09:00",
     "video_id": "fB-kwyD64zI"
-  },
-  {
-    "num": 29,
-    "episode_id": "29_hangain_ryo_scalp_essence",
-    "celeb": "한가인",
-    "brand": "려 (RYO)",
-    "name": "루트젠 탈모증상전문케어 두피 에센스",
-    "price": "",
-    "category": "스킨케어",
-    "url": "https://link.coupang.com/a/i4klZUOkua",
-    "has_affiliate": true,
-    "thumb": "assets/thumbs/ep_029.jpg",
-    "tags": [
-      "한가인 두피에센스",
-      "정수리 탈모",
-      "뿌리 볼륨"
-    ],
-    "released_at": "2026-12-07 12:00:53.588946+09:00",
-    "video_id": "b5-QZhwckqw"
   },
   {
     "num": 20,
