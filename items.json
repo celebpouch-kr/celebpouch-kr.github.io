@@ -1,5 +1,24 @@
 [
   {
+    "num": 64,
+    "episode_id": "64_taeyeon_tocobo_mint_lip_mask",
+    "celeb": "태연",
+    "brand": "토코보 (TOCOBO)",
+    "name": "토코보 민트 쿨링 립 마스크 20ml",
+    "price": "",
+    "category": "립밤/립",
+    "url": "https://link.coupang.com/a/jzpRn2eUfY",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_064.jpg",
+    "tags": [
+      "립각질",
+      "토코보립마스크",
+      "태연립밤"
+    ],
+    "released_at": "2026-12-18 20:00:00+09:00",
+    "video_id": "VIhFvY6ce24"
+  },
+  {
     "num": 1,
     "episode_id": "01_yujin_eos_lotion",
     "celeb": "안유진",
