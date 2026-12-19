@@ -1,5 +1,24 @@
 [
   {
+    "num": 65,
+    "episode_id": "65_anda_bringgreen_teatree_cica_cream",
+    "celeb": "안다",
+    "brand": "브링그린 (BRINGGREEN)",
+    "name": "브링그린 티트리 시카 수딩 크림 플러스 100ml",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/jA1UhsjSU0",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_065.jpg",
+    "tags": [
+      "진정크림",
+      "브링그린",
+      "티트리크림"
+    ],
+    "released_at": "2026-12-19 20:00:00+09:00",
+    "video_id": "BvVL9pe1IgA"
+  },
+  {
     "num": 64,
     "episode_id": "64_taeyeon_tocobo_mint_lip_mask",
     "celeb": "태연",
