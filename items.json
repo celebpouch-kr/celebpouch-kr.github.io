@@ -1,5 +1,24 @@
 [
   {
+    "num": 66,
+    "episode_id": "66_joy_biopeeling_herbal_lotion",
+    "celeb": "조이",
+    "brand": "바이오필링 (BIO-PEELING)",
+    "name": "바이오필링 허벌 로션 200ml",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/jC1FPxuWrY",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_066.jpg",
+    "tags": [
+      "진정토너",
+      "바이오필링",
+      "허벌로션"
+    ],
+    "released_at": "2026-12-20 20:00:00+09:00",
+    "video_id": "hwG3FJZtByQ"
+  },
+  {
     "num": 65,
     "episode_id": "65_anda_bringgreen_teatree_cica_cream",
     "celeb": "안다",

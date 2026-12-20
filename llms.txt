@@ -11,6 +11,7 @@
 ## 등록 제품 목록 (최신순)
 | 번호 | 셀럽 | 제품 정식명 | 상세 URL | 원본 영상 URL |
 | --- | --- | --- | --- | --- |
+| 66 | 조이 | 바이오필링 (BIO-PEELING) 바이오필링 허벌 로션 200ml | https://celebpouch-kr.github.io/p/66/ | https://www.youtube.com/watch?v=mxQcFLgeO1Y |
 | 65 | 안다 | 브링그린 (BRINGGREEN) 브링그린 티트리 시카 수딩 크림 플러스 100ml | https://celebpouch-kr.github.io/p/65/ | https://www.youtube.com/watch?v=6FIxNjZu1CY |
 | 64 | 태연 | 토코보 (TOCOBO) 토코보 민트 쿨링 립 마스크 20ml | https://celebpouch-kr.github.io/p/64/ | https://www.youtube.com/watch?v=CjNHUqGbTDo |
 | 1 | 안유진 | eos 바닐라 캐시미어 바디로션 | https://celebpouch-kr.github.io/p/01/ | https://www.youtube.com/watch?v=8o3M3DmY05E |
@@ -61,7 +62,7 @@
 | --- | :---: | --- |
 | 수분·장벽 크림 | 9개 | https://celebpouch-kr.github.io/top/cream/ |
 | 선크림·톤업 | 8개 | https://celebpouch-kr.github.io/top/sunscreen/ |
-| 데일리 뷰티 | 6개 | https://celebpouch-kr.github.io/top/beauty/ |
+| 데일리 뷰티 | 7개 | https://celebpouch-kr.github.io/top/beauty/ |
 | 치약·구강케어 | 5개 | https://celebpouch-kr.github.io/top/oral/ |
 | 베이스·메이크업 | 4개 | https://celebpouch-kr.github.io/top/base/ |
 | 바디·향수 | 4개 | https://celebpouch-kr.github.io/top/body/ |
