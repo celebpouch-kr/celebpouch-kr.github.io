@@ -11,6 +11,7 @@
 ## 등록 제품 목록 (최신순)
 | 번호 | 셀럽 | 제품 정식명 | 상세 URL | 원본 영상 URL |
 | --- | --- | --- | --- | --- |
+| 68 | 찐친 | 아윤채 (AYUNCHE) 리밸런싱 스파클링 에센스 | https://celebpouch-kr.github.io/p/68/ | https://www.youtube.com/watch?v=cbmOtYnQWvU |
 | 67 | 코덕 | 투쿨포스쿨 (too cool for school) 아트클래스 스머징 트임 라이너 | https://celebpouch-kr.github.io/p/67/ | https://www.youtube.com/watch?v=OVCmnGqk8jo |
 | 66 | 조이 | 바이오필링 (BIO-PEELING) 바이오필링 허벌 로션 200ml | https://celebpouch-kr.github.io/p/66/ | https://www.youtube.com/watch?v=mxQcFLgeO1Y |
 | 65 | 안다 | 브링그린 (BRINGGREEN) 브링그린 티트리 시카 수딩 크림 플러스 100ml | https://celebpouch-kr.github.io/p/65/ | https://www.youtube.com/watch?v=6FIxNjZu1CY |
@@ -65,7 +66,7 @@
 | 데일리 뷰티 | 8개 | https://celebpouch-kr.github.io/top/beauty/ |
 | 선크림·톤업 | 8개 | https://celebpouch-kr.github.io/top/sunscreen/ |
 | 치약·구강케어 | 5개 | https://celebpouch-kr.github.io/top/oral/ |
+| 세럼·앰플 | 5개 | https://celebpouch-kr.github.io/top/serum/ |
 | 베이스·메이크업 | 4개 | https://celebpouch-kr.github.io/top/base/ |
 | 바디·향수 | 4개 | https://celebpouch-kr.github.io/top/body/ |
 | 립밤·립스틱 | 4개 | https://celebpouch-kr.github.io/top/lip/ |
-| 세럼·앰플 | 4개 | https://celebpouch-kr.github.io/top/serum/ |
