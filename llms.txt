@@ -11,6 +11,7 @@
 ## 등록 제품 목록 (최신순)
 | 번호 | 셀럽 | 제품 정식명 | 상세 URL | 원본 영상 URL |
 | --- | --- | --- | --- | --- |
+| 72 | 김나영 | 하트퍼센트 (HEART PERCENT) 도트 온 무드 립펜슬 20 살몬베이지 | https://celebpouch-kr.github.io/p/72/ | https://www.youtube.com/watch?v=IABJQCbkTGU |
 | 71 | 최화정 | 페리페라 (peripera) 잉크 더 벨벳 립틴트 16 하트백만개 | https://celebpouch-kr.github.io/p/71/ | https://www.youtube.com/watch?v=q_DzROwt-3Y |
 | 70 | 50대 | 정샘물 (JUNGSAEMMOOL) 스킨 누더 쿠션 컨실러 미디엄 | https://celebpouch-kr.github.io/p/70/ | https://www.youtube.com/watch?v=o-_mlH1NmMA |
 | 69 | 이사배 | 클리오 (CLIO) 킬커버 에어리핏 컨실러 3호 리넨 | https://celebpouch-kr.github.io/p/69/ | https://www.youtube.com/watch?v=U2h2he09AEk |
@@ -68,7 +69,7 @@
 | 데일리 뷰티 | 9개 | https://celebpouch-kr.github.io/top/beauty/ |
 | 수분·장벽 크림 | 9개 | https://celebpouch-kr.github.io/top/cream/ |
 | 선크림·톤업 | 9개 | https://celebpouch-kr.github.io/top/sunscreen/ |
-| 립밤·립스틱 | 5개 | https://celebpouch-kr.github.io/top/lip/ |
+| 립밤·립스틱 | 6개 | https://celebpouch-kr.github.io/top/lip/ |
 | 치약·구강케어 | 5개 | https://celebpouch-kr.github.io/top/oral/ |
 | 세럼·앰플 | 5개 | https://celebpouch-kr.github.io/top/serum/ |
 | 베이스·메이크업 | 4개 | https://celebpouch-kr.github.io/top/base/ |
