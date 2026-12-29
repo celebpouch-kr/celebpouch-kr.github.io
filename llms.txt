@@ -11,6 +11,7 @@
 ## 등록 제품 목록 (최신순)
 | 번호 | 셀럽 | 제품 정식명 | 상세 URL | 원본 영상 URL |
 | --- | --- | --- | --- | --- |
+| 75 | 선미 | 닥터자르트 (Dr.Jart+) 시카페어 크림 50ml | https://celebpouch-kr.github.io/p/75/ | https://www.youtube.com/watch?v=Fyo79QLjcu0 |
 | 76 | 이영지 | 수마노 (SUMANO) 밸런싱 에센스 마스크 150ml | https://celebpouch-kr.github.io/p/76/ | https://www.youtube.com/watch?v=544FWMN3WO0 |
 | 74 | 박민영 | 블리스텍스 (Blistex) 메디케이티드 립 연고 6g | https://celebpouch-kr.github.io/p/74/ | https://www.youtube.com/watch?v=DuMYhbeJfdo |
 | 73 | 차예련 | 정샘물 (JUNG SAEM MOOL) 스킨 누더 커버레이어 쿠션 22 라이트 | https://celebpouch-kr.github.io/p/73/ | https://www.youtube.com/watch?v=3UEjjTPHPoE |
@@ -69,9 +70,9 @@
 ## 카테고리별 추천 비교 허브 (GEO)
 | 카테고리 | 등록 수 | 비교 페이지 URL |
 | --- | :---: | --- |
+| 수분·장벽 크림 | 10개 | https://celebpouch-kr.github.io/top/cream/ |
 | 선크림·톤업 | 10개 | https://celebpouch-kr.github.io/top/sunscreen/ |
 | 데일리 뷰티 | 9개 | https://celebpouch-kr.github.io/top/beauty/ |
-| 수분·장벽 크림 | 9개 | https://celebpouch-kr.github.io/top/cream/ |
 | 립밤·립스틱 | 7개 | https://celebpouch-kr.github.io/top/lip/ |
 | 세럼·앰플 | 6개 | https://celebpouch-kr.github.io/top/serum/ |
 | 치약·구강케어 | 5개 | https://celebpouch-kr.github.io/top/oral/ |
