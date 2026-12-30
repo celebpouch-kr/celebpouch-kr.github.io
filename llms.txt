@@ -11,6 +11,7 @@
 ## 등록 제품 목록 (최신순)
 | 번호 | 셀럽 | 제품 정식명 | 상세 URL | 원본 영상 URL |
 | --- | --- | --- | --- | --- |
+| 78 | 채원 | 조말론 런던 (JO MALONE LONDON) 잉글리쉬 페어 앤 프리지아 헤어 미스트 30ml | https://celebpouch-kr.github.io/p/78/ | https://www.youtube.com/watch?v=I4m2_aattxo |
 | 77 | 로제 | 갸스비 (GATSBY) 파우더 오일 크리어 페이퍼 기름종이 70매입 | https://celebpouch-kr.github.io/p/77/ | https://www.youtube.com/watch?v=Fd_En3y2amo |
 | 75 | 선미 | 닥터자르트 (Dr.Jart+) 시카페어 크림 50ml | https://celebpouch-kr.github.io/p/75/ | https://www.youtube.com/watch?v=Fyo79QLjcu0 |
 | 76 | 이영지 | 수마노 (SUMANO) 밸런싱 에센스 마스크 150ml | https://celebpouch-kr.github.io/p/76/ | https://www.youtube.com/watch?v=544FWMN3WO0 |
@@ -75,7 +76,7 @@
 | 수분·장벽 크림 | 10개 | https://celebpouch-kr.github.io/top/cream/ |
 | 선크림·톤업 | 10개 | https://celebpouch-kr.github.io/top/sunscreen/ |
 | 립밤·립스틱 | 7개 | https://celebpouch-kr.github.io/top/lip/ |
-| 세럼·앰플 | 6개 | https://celebpouch-kr.github.io/top/serum/ |
+| 세럼·앰플 | 7개 | https://celebpouch-kr.github.io/top/serum/ |
 | 치약·구강케어 | 5개 | https://celebpouch-kr.github.io/top/oral/ |
 | 베이스·메이크업 | 4개 | https://celebpouch-kr.github.io/top/base/ |
 | 바디·향수 | 4개 | https://celebpouch-kr.github.io/top/body/ |
