@@ -1,5 +1,24 @@
 [
   {
+    "num": 80,
+    "episode_id": "80_hanhyejin_zeroid_soothing_cream",
+    "celeb": "한혜진",
+    "brand": "제로이드 (ZEROID)",
+    "name": "수딩 크림 160ml",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/jRQ6yiOTw4",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_080.jpg",
+    "tags": [
+      "수딩 크림",
+      "제로이드",
+      "화장 전 기초"
+    ],
+    "released_at": "2026-12-31 20:00:00+09:00",
+    "video_id": "xEwajTRpuNk"
+  },
+  {
     "num": 79,
     "episode_id": "79_chaejungan_mixsoon_centella_essence",
     "celeb": "채정안",

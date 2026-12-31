@@ -11,6 +11,7 @@
 ## 등록 제품 목록 (최신순)
 | 번호 | 셀럽 | 제품 정식명 | 상세 URL | 원본 영상 URL |
 | --- | --- | --- | --- | --- |
+| 80 | 한혜진 | 제로이드 (ZEROID) 수딩 크림 160ml | https://celebpouch-kr.github.io/p/80/ | https://www.youtube.com/watch?v=ntsiwrBkRHs |
 | 79 | 채정안 | 믹순 (mixsoon) 순디 병풀 에센스 100ml | https://celebpouch-kr.github.io/p/79/ | https://www.youtube.com/watch?v=U87YpqqqhHo |
 | 78 | 채원 | 조말론 런던 (JO MALONE LONDON) 잉글리쉬 페어 앤 프리지아 헤어 미스트 30ml | https://celebpouch-kr.github.io/p/78/ | https://www.youtube.com/watch?v=I4m2_aattxo |
 | 77 | 로제 | 갸스비 (GATSBY) 파우더 오일 크리어 페이퍼 기름종이 70매입 | https://celebpouch-kr.github.io/p/77/ | https://www.youtube.com/watch?v=Fd_En3y2amo |
@@ -73,8 +74,8 @@
 ## 카테고리별 추천 비교 허브 (GEO)
 | 카테고리 | 등록 수 | 비교 페이지 URL |
 | --- | :---: | --- |
+| 수분·장벽 크림 | 11개 | https://celebpouch-kr.github.io/top/cream/ |
 | 데일리 뷰티 | 10개 | https://celebpouch-kr.github.io/top/beauty/ |
-| 수분·장벽 크림 | 10개 | https://celebpouch-kr.github.io/top/cream/ |
 | 선크림·톤업 | 10개 | https://celebpouch-kr.github.io/top/sunscreen/ |
 | 세럼·앰플 | 8개 | https://celebpouch-kr.github.io/top/serum/ |
 | 립밤·립스틱 | 7개 | https://celebpouch-kr.github.io/top/lip/ |
