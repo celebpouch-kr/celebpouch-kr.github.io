@@ -1,5 +1,24 @@
 [
   {
+    "num": 83,
+    "episode_id": "83_choihwajung_aromatica_salt_shampoo",
+    "celeb": "최화정",
+    "brand": "아로마티카 (AROMATICA)",
+    "name": "로즈마리 솔트 스크럽 샴푸 300g",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/jRSMicPwbs",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_083.jpg",
+    "tags": [
+      "두피 스크럽",
+      "아로마티카",
+      "머리 볼륨"
+    ],
+    "released_at": "2027-01-02 07:00:00+09:00",
+    "video_id": "deQCxXGOMyA"
+  },
+  {
     "num": 82,
     "episode_id": "82_seulgi_amlactin_body_lotion",
     "celeb": "슬기",

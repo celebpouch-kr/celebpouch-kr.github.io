@@ -11,6 +11,7 @@
 ## 등록 제품 목록 (최신순)
 | 번호 | 셀럽 | 제품 정식명 | 상세 URL | 원본 영상 URL |
 | --- | --- | --- | --- | --- |
+| 83 | 최화정 | 아로마티카 (AROMATICA) 로즈마리 솔트 스크럽 샴푸 300g | https://celebpouch-kr.github.io/p/83/ | https://www.youtube.com/watch?v=EcDHJ5Ezf4U |
 | 82 | 슬기 | 암락틴 (AmLactin) 데일리 릴리프 락틱애씨드 12% 로션 225g | https://celebpouch-kr.github.io/p/82/ | https://www.youtube.com/watch?v=Sgh-K71lV8I |
 | 81 | 최화정 | 송월타올 화이트 때밀이 (흰색 때수건) | https://celebpouch-kr.github.io/p/81/ | https://www.youtube.com/watch?v=asAv9hbR29s |
 | 80 | 한혜진 | 제로이드 (ZEROID) 수딩 크림 160ml | https://celebpouch-kr.github.io/p/80/ | https://www.youtube.com/watch?v=ntsiwrBkRHs |
@@ -84,3 +85,4 @@
 | 바디·향수 | 5개 | https://celebpouch-kr.github.io/top/body/ |
 | 치약·구강케어 | 5개 | https://celebpouch-kr.github.io/top/oral/ |
 | 베이스·메이크업 | 4개 | https://celebpouch-kr.github.io/top/base/ |
+| 샴푸·두피케어 | 1개 | https://celebpouch-kr.github.io/top/hair/ |
