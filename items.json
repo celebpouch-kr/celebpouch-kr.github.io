@@ -1,5 +1,24 @@
 [
   {
+    "num": 86,
+    "episode_id": "86_hanhyejin_revitalash_thickening_shampoo",
+    "celeb": "한혜진",
+    "brand": "리바이탈래쉬 (RevitaLash)",
+    "name": "씨크닝 샴푸",
+    "price": "",
+    "category": "스킨케어",
+    "url": "https://link.coupang.com/a/jWAyo4eFhY",
+    "has_affiliate": true,
+    "thumb": "assets/thumbs/ep_086.jpg",
+    "tags": [
+      "샴푸",
+      "리바이탈래쉬",
+      "두피 관리"
+    ],
+    "released_at": "2027-01-02 20:00:00+09:00",
+    "video_id": "7nIcNT22Z7E"
+  },
+  {
     "num": 83,
     "episode_id": "83_choihwajung_aromatica_salt_shampoo",
     "celeb": "최화정",
